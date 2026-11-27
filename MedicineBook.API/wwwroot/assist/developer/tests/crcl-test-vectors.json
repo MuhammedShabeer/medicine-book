@@ -1,0 +1,1867 @@
+{
+ "title": "Hulool 360° CrCl (Cockcroft-Gault) reference test vectors",
+ "generated": "2026-11-22",
+ "method": "CrCl = (140 - age) x weight / (72 x SCr mg/dL), x 0.85 if female; SCr umol/L / 88.4 = mg/dL; IBW (Devine) male 50 / female 45.5 + 2.3 kg per inch over 60 in; AdjBW = IBW + 0.4 x (actual - IBW) when actual > IBW; weight used: BMI < 18.5 actual; 18.5-24.9 IBW (actual if lower); >= 25 AdjBW; no height = actual",
+ "limits": {
+  "age_years": [
+   18,
+   120
+  ],
+  "weight_kg": [
+   20,
+   350
+  ],
+  "height_cm": [
+   120,
+   230
+  ],
+  "scr_umol_L": [
+   20,
+   2000
+  ],
+  "scr_mg_dL": [
+   0.2,
+   22.6
+  ]
+ },
+ "tolerance_ml_min": 0.05,
+ "cases": [
+  {
+   "case": "Worked example 1",
+   "input": {
+    "sex": "m",
+    "age": 65,
+    "weight_kg": 80,
+    "height_cm": 170,
+    "scr": 110,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.2443,
+    "crcl_actual": 66.97,
+    "ibw_kg": 65.94,
+    "bmi": 27.68,
+    "crcl_ibw": 55.2,
+    "adjbw_kg": 71.56,
+    "crcl_adjbw": 59.91,
+    "weight_used": "adj",
+    "weight_kg": 71.56,
+    "crcl": 59.91
+   }
+  },
+  {
+   "case": "Worked example 2",
+   "input": {
+    "sex": "f",
+    "age": 78,
+    "weight_kg": 52,
+    "height_cm": 155,
+    "scr": 95,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.0747,
+    "crcl_actual": 35.42,
+    "ibw_kg": 47.85,
+    "bmi": 21.64,
+    "crcl_ibw": 32.59,
+    "adjbw_kg": 49.51,
+    "crcl_adjbw": 33.72,
+    "weight_used": "ibw",
+    "weight_kg": 47.85,
+    "crcl": 32.59
+   }
+  },
+  {
+   "case": "mg/dL input",
+   "input": {
+    "sex": "m",
+    "age": 45,
+    "weight_kg": 120,
+    "height_cm": 175,
+    "scr": 1.3,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.3,
+    "crcl_actual": 121.79,
+    "ibw_kg": 70.46,
+    "bmi": 39.18,
+    "crcl_ibw": 71.52,
+    "adjbw_kg": 90.28,
+    "crcl_adjbw": 91.63,
+    "weight_used": "adj",
+    "weight_kg": 90.28,
+    "crcl": 91.63
+   }
+  },
+  {
+   "case": "No height: actual weight",
+   "input": {
+    "sex": "m",
+    "age": 50,
+    "weight_kg": 70,
+    "height_cm": null,
+    "scr": 90,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.0181,
+    "crcl_actual": 85.94,
+    "weight_used": "actual",
+    "weight_kg": 70,
+    "crcl": 85.94
+   }
+  },
+  {
+   "case": "Underweight",
+   "input": {
+    "sex": "f",
+    "age": 30,
+    "weight_kg": 40,
+    "height_cm": 165,
+    "scr": 60,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.6787,
+    "crcl_actual": 76.53,
+    "ibw_kg": 56.91,
+    "bmi": 14.69,
+    "crcl_ibw": 108.88,
+    "weight_used": "actual",
+    "weight_kg": 40,
+    "crcl": 76.53
+   }
+  },
+  {
+   "case": "Normal BMI, actual below IBW",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 62,
+    "height_cm": 180,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.905,
+    "crcl_actual": 95.15,
+    "ibw_kg": 74.99,
+    "bmi": 19.14,
+    "crcl_ibw": 115.09,
+    "weight_used": "actual",
+    "weight_kg": 62,
+    "crcl": 95.15
+   }
+  },
+  {
+   "case": "Obese",
+   "input": {
+    "sex": "f",
+    "age": 55,
+    "weight_kg": 130,
+    "height_cm": 160,
+    "scr": 100,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.1312,
+    "crcl_actual": 115.32,
+    "ibw_kg": 52.38,
+    "bmi": 50.78,
+    "crcl_ibw": 46.47,
+    "adjbw_kg": 83.43,
+    "crcl_adjbw": 74.01,
+    "weight_used": "adj",
+    "weight_kg": 83.43,
+    "crcl": 74.01
+   }
+  },
+  {
+   "case": "Morbidly obese",
+   "input": {
+    "sex": "m",
+    "age": 60,
+    "weight_kg": 200,
+    "height_cm": 178,
+    "scr": 150,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.6968,
+    "crcl_actual": 130.96,
+    "ibw_kg": 73.18,
+    "bmi": 63.12,
+    "crcl_ibw": 47.92,
+    "adjbw_kg": 123.91,
+    "crcl_adjbw": 81.14,
+    "weight_used": "adj",
+    "weight_kg": 123.91,
+    "crcl": 81.14
+   }
+  },
+  {
+   "case": "Elderly low creatinine",
+   "input": {
+    "sex": "f",
+    "age": 90,
+    "weight_kg": 45,
+    "height_cm": 150,
+    "scr": 40,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.4525,
+    "crcl_actual": 58.7,
+    "ibw_kg": 43.33,
+    "bmi": 20.0,
+    "crcl_ibw": 56.52,
+    "adjbw_kg": 44.0,
+    "crcl_adjbw": 57.39,
+    "weight_used": "ibw",
+    "weight_kg": 43.33,
+    "crcl": 56.52
+   }
+  },
+  {
+   "case": "Severe impairment",
+   "input": {
+    "sex": "m",
+    "age": 70,
+    "weight_kg": 75,
+    "height_cm": 172,
+    "scr": 600,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 6.7873,
+    "crcl_actual": 10.74,
+    "ibw_kg": 67.75,
+    "bmi": 25.35,
+    "crcl_ibw": 9.7,
+    "adjbw_kg": 70.65,
+    "crcl_adjbw": 10.12,
+    "weight_used": "adj",
+    "weight_kg": 70.65,
+    "crcl": 10.12
+   }
+  },
+  {
+   "case": "Boundary age 18",
+   "input": {
+    "sex": "m",
+    "age": 18,
+    "weight_kg": 70,
+    "height_cm": 175,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.905,
+    "crcl_actual": 131.07,
+    "ibw_kg": 70.46,
+    "bmi": 22.86,
+    "crcl_ibw": 131.94,
+    "weight_used": "actual",
+    "weight_kg": 70,
+    "crcl": 131.07
+   }
+  },
+  {
+   "case": "Boundary age 120",
+   "input": {
+    "sex": "f",
+    "age": 120,
+    "weight_kg": 50,
+    "height_cm": 155,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.905,
+    "crcl_actual": 13.05,
+    "ibw_kg": 47.85,
+    "bmi": 20.81,
+    "crcl_ibw": 12.49,
+    "adjbw_kg": 48.71,
+    "crcl_adjbw": 12.71,
+    "weight_used": "ibw",
+    "weight_kg": 47.85,
+    "crcl": 12.49
+   }
+  },
+  {
+   "case": "Out of range: child",
+   "input": {
+    "sex": "m",
+    "age": 12,
+    "weight_kg": 40,
+    "height_cm": 150,
+    "scr": 50,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: age<18"
+   }
+  },
+  {
+   "case": "Out of range: age",
+   "input": {
+    "sex": "f",
+    "age": 130,
+    "weight_kg": 50,
+    "height_cm": 155,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: age>120"
+   }
+  },
+  {
+   "case": "Out of range: weight low",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 15,
+    "height_cm": 170,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: weight"
+   }
+  },
+  {
+   "case": "Out of range: weight high",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 400,
+    "height_cm": 170,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: weight"
+   }
+  },
+  {
+   "case": "Out of range: height",
+   "input": {
+    "sex": "f",
+    "age": 40,
+    "weight_kg": 60,
+    "height_cm": 100,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: height"
+   }
+  },
+  {
+   "case": "Out of range: creatinine µmol",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 70,
+    "height_cm": 170,
+    "scr": 5000,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: creatinine"
+   }
+  },
+  {
+   "case": "Unit slip: 1.1 entered as µmol/L",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 70,
+    "height_cm": 170,
+    "scr": 1.1,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: creatinine"
+   }
+  },
+  {
+   "case": "Unit slip: 110 entered as mg/dL",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 70,
+    "height_cm": 170,
+    "scr": 110,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "out of range: creatinine"
+   }
+  },
+  {
+   "case": "Missing creatinine",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 70,
+    "height_cm": 170,
+    "scr": null,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "missing: serum creatinine"
+   }
+  },
+  {
+   "case": "Missing sex",
+   "input": {
+    "sex": null,
+    "age": 40,
+    "weight_kg": 70,
+    "height_cm": 170,
+    "scr": 80,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": false,
+    "reason": "missing: sex"
+   }
+  },
+  {
+   "case": "Random 1",
+   "input": {
+    "sex": "m",
+    "age": 96,
+    "weight_kg": 40.3,
+    "height_cm": 179.5,
+    "scr": 8.12,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.12,
+    "crcl_actual": 3.03,
+    "ibw_kg": 74.54,
+    "bmi": 12.51,
+    "crcl_ibw": 5.61,
+    "weight_used": "actual",
+    "weight_kg": 40.3,
+    "crcl": 3.03
+   }
+  },
+  {
+   "case": "Random 2",
+   "input": {
+    "sex": "m",
+    "age": 81,
+    "weight_kg": 139.1,
+    "height_cm": 157.5,
+    "scr": 3.88,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.88,
+    "crcl_actual": 29.38,
+    "ibw_kg": 54.62,
+    "bmi": 56.07,
+    "crcl_ibw": 11.54,
+    "adjbw_kg": 88.41,
+    "crcl_adjbw": 18.67,
+    "weight_used": "adj",
+    "weight_kg": 88.41,
+    "crcl": 18.67
+   }
+  },
+  {
+   "case": "Random 3",
+   "input": {
+    "sex": "f",
+    "age": 84,
+    "weight_kg": 103.4,
+    "height_cm": 160.6,
+    "scr": 1.72,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.72,
+    "crcl_actual": 39.74,
+    "ibw_kg": 52.93,
+    "bmi": 40.09,
+    "crcl_ibw": 20.34,
+    "adjbw_kg": 73.12,
+    "crcl_adjbw": 28.1,
+    "weight_used": "adj",
+    "weight_kg": 73.12,
+    "crcl": 28.1
+   }
+  },
+  {
+   "case": "Random 4",
+   "input": {
+    "sex": "f",
+    "age": 95,
+    "weight_kg": 135.4,
+    "height_cm": 169.0,
+    "scr": 2.56,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.56,
+    "crcl_actual": 28.1,
+    "ibw_kg": 60.53,
+    "bmi": 47.41,
+    "crcl_ibw": 12.56,
+    "adjbw_kg": 90.48,
+    "crcl_adjbw": 18.78,
+    "weight_used": "adj",
+    "weight_kg": 90.48,
+    "crcl": 18.78
+   }
+  },
+  {
+   "case": "Random 5",
+   "input": {
+    "sex": "f",
+    "age": 81,
+    "weight_kg": 159.0,
+    "height_cm": 187.2,
+    "scr": 384.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 4.3439,
+    "crcl_actual": 25.5,
+    "ibw_kg": 77.01,
+    "bmi": 45.37,
+    "crcl_ibw": 12.35,
+    "adjbw_kg": 109.81,
+    "crcl_adjbw": 17.61,
+    "weight_used": "adj",
+    "weight_kg": 109.81,
+    "crcl": 17.61
+   }
+  },
+  {
+   "case": "Random 6",
+   "input": {
+    "sex": "m",
+    "age": 75,
+    "weight_kg": 144.7,
+    "height_cm": 170.2,
+    "scr": 193.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.1833,
+    "crcl_actual": 59.83,
+    "ibw_kg": 66.12,
+    "bmi": 49.95,
+    "crcl_ibw": 27.34,
+    "adjbw_kg": 97.55,
+    "crcl_adjbw": 40.34,
+    "weight_used": "adj",
+    "weight_kg": 97.55,
+    "crcl": 40.34
+   }
+  },
+  {
+   "case": "Random 7",
+   "input": {
+    "sex": "f",
+    "age": 51,
+    "weight_kg": 61.7,
+    "height_cm": 176.2,
+    "scr": 7.41,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.41,
+    "crcl_actual": 8.75,
+    "ibw_kg": 67.05,
+    "bmi": 19.87,
+    "crcl_ibw": 9.51,
+    "weight_used": "actual",
+    "weight_kg": 61.7,
+    "crcl": 8.75
+   }
+  },
+  {
+   "case": "Random 8",
+   "input": {
+    "sex": "m",
+    "age": 28,
+    "weight_kg": 118.0,
+    "height_cm": 163.7,
+    "scr": 4.3,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 4.3,
+    "crcl_actual": 42.69,
+    "ibw_kg": 60.23,
+    "bmi": 44.03,
+    "crcl_ibw": 21.79,
+    "adjbw_kg": 83.34,
+    "crcl_adjbw": 30.15,
+    "weight_used": "adj",
+    "weight_kg": 83.34,
+    "crcl": 30.15
+   }
+  },
+  {
+   "case": "Random 9",
+   "input": {
+    "sex": "f",
+    "age": 65,
+    "weight_kg": 95.0,
+    "height_cm": 145.9,
+    "scr": 2.44,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.44,
+    "crcl_actual": 34.47,
+    "ibw_kg": 39.61,
+    "bmi": 44.63,
+    "crcl_ibw": 14.38,
+    "adjbw_kg": 61.77,
+    "crcl_adjbw": 22.41,
+    "weight_used": "adj",
+    "weight_kg": 61.77,
+    "crcl": 22.41
+   }
+  },
+  {
+   "case": "Random 10",
+   "input": {
+    "sex": "m",
+    "age": 53,
+    "weight_kg": 96.1,
+    "height_cm": 160.5,
+    "scr": 586.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 6.629,
+    "crcl_actual": 17.52,
+    "ibw_kg": 57.33,
+    "bmi": 37.31,
+    "crcl_ibw": 10.45,
+    "adjbw_kg": 72.84,
+    "crcl_adjbw": 13.28,
+    "weight_used": "adj",
+    "weight_kg": 72.84,
+    "crcl": 13.28
+   }
+  },
+  {
+   "case": "Random 11",
+   "input": {
+    "sex": "f",
+    "age": 80,
+    "weight_kg": 167.3,
+    "height_cm": 156.5,
+    "scr": 789.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.9253,
+    "crcl_actual": 13.28,
+    "ibw_kg": 49.21,
+    "bmi": 68.31,
+    "crcl_ibw": 3.91,
+    "adjbw_kg": 96.45,
+    "crcl_adjbw": 7.65,
+    "weight_used": "adj",
+    "weight_kg": 96.45,
+    "crcl": 7.65
+   }
+  },
+  {
+   "case": "Random 12",
+   "input": {
+    "sex": "m",
+    "age": 69,
+    "weight_kg": 57.6,
+    "height_cm": 199.7,
+    "scr": 522.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 5.905,
+    "crcl_actual": 9.62,
+    "ibw_kg": 92.83,
+    "bmi": 14.44,
+    "crcl_ibw": 15.5,
+    "weight_used": "actual",
+    "weight_kg": 57.6,
+    "crcl": 9.62
+   }
+  },
+  {
+   "case": "Random 13",
+   "input": {
+    "sex": "f",
+    "age": 32,
+    "weight_kg": 130.6,
+    "height_cm": 168.6,
+    "scr": 278.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.1448,
+    "crcl_actual": 52.95,
+    "ibw_kg": 60.17,
+    "bmi": 45.94,
+    "crcl_ibw": 24.39,
+    "adjbw_kg": 88.34,
+    "crcl_adjbw": 35.82,
+    "weight_used": "adj",
+    "weight_kg": 88.34,
+    "crcl": 35.82
+   }
+  },
+  {
+   "case": "Random 14",
+   "input": {
+    "sex": "m",
+    "age": 29,
+    "weight_kg": 52.2,
+    "height_cm": 158.4,
+    "scr": 7.79,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.79,
+    "crcl_actual": 10.33,
+    "ibw_kg": 55.43,
+    "bmi": 20.8,
+    "crcl_ibw": 10.97,
+    "weight_used": "actual",
+    "weight_kg": 52.2,
+    "crcl": 10.33
+   }
+  },
+  {
+   "case": "Random 15",
+   "input": {
+    "sex": "f",
+    "age": 62,
+    "weight_kg": 129.7,
+    "height_cm": 198.5,
+    "scr": 178.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.0136,
+    "crcl_actual": 59.31,
+    "ibw_kg": 87.24,
+    "bmi": 32.92,
+    "crcl_ibw": 39.9,
+    "adjbw_kg": 104.23,
+    "crcl_adjbw": 47.66,
+    "weight_used": "adj",
+    "weight_kg": 104.23,
+    "crcl": 47.66
+   }
+  },
+  {
+   "case": "Random 16",
+   "input": {
+    "sex": "f",
+    "age": 47,
+    "weight_kg": 105.0,
+    "height_cm": 162.2,
+    "scr": 878.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.9321,
+    "crcl_actual": 11.61,
+    "ibw_kg": 54.37,
+    "bmi": 39.91,
+    "crcl_ibw": 6.01,
+    "adjbw_kg": 74.62,
+    "crcl_adjbw": 8.25,
+    "weight_used": "adj",
+    "weight_kg": 74.62,
+    "crcl": 8.25
+   }
+  },
+  {
+   "case": "Random 17",
+   "input": {
+    "sex": "m",
+    "age": 72,
+    "weight_kg": 138.2,
+    "height_cm": 145.9,
+    "scr": 2.75,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.75,
+    "crcl_actual": 47.46,
+    "ibw_kg": 44.11,
+    "bmi": 64.92,
+    "crcl_ibw": 15.15,
+    "adjbw_kg": 81.75,
+    "crcl_adjbw": 28.08,
+    "weight_used": "adj",
+    "weight_kg": 81.75,
+    "crcl": 28.08
+   }
+  },
+  {
+   "case": "Random 18",
+   "input": {
+    "sex": "m",
+    "age": 20,
+    "weight_kg": 65.2,
+    "height_cm": 175.0,
+    "scr": 2.67,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.67,
+    "crcl_actual": 40.7,
+    "ibw_kg": 70.46,
+    "bmi": 21.29,
+    "crcl_ibw": 43.99,
+    "weight_used": "actual",
+    "weight_kg": 65.2,
+    "crcl": 40.7
+   }
+  },
+  {
+   "case": "Random 19",
+   "input": {
+    "sex": "f",
+    "age": 67,
+    "weight_kg": 117.2,
+    "height_cm": 176.1,
+    "scr": 834.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.4344,
+    "crcl_actual": 10.71,
+    "ibw_kg": 66.96,
+    "bmi": 37.79,
+    "crcl_ibw": 6.12,
+    "adjbw_kg": 87.06,
+    "crcl_adjbw": 7.95,
+    "weight_used": "adj",
+    "weight_kg": 87.06,
+    "crcl": 7.95
+   }
+  },
+  {
+   "case": "Random 20",
+   "input": {
+    "sex": "m",
+    "age": 56,
+    "weight_kg": 42.5,
+    "height_cm": 198.3,
+    "scr": 856.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.6833,
+    "crcl_actual": 5.12,
+    "ibw_kg": 91.56,
+    "bmi": 10.81,
+    "crcl_ibw": 11.03,
+    "weight_used": "actual",
+    "weight_kg": 42.5,
+    "crcl": 5.12
+   }
+  },
+  {
+   "case": "Random 21",
+   "input": {
+    "sex": "m",
+    "age": 43,
+    "weight_kg": 148.1,
+    "height_cm": 161.3,
+    "scr": 315.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.5633,
+    "crcl_actual": 55.99,
+    "ibw_kg": 58.06,
+    "bmi": 56.92,
+    "crcl_ibw": 21.95,
+    "adjbw_kg": 94.08,
+    "crcl_adjbw": 35.57,
+    "weight_used": "adj",
+    "weight_kg": 94.08,
+    "crcl": 35.57
+   }
+  },
+  {
+   "case": "Random 22",
+   "input": {
+    "sex": "f",
+    "age": 79,
+    "weight_kg": 168.8,
+    "height_cm": 145.3,
+    "scr": 9.47,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.47,
+    "crcl_actual": 12.84,
+    "ibw_kg": 39.07,
+    "bmi": 79.95,
+    "crcl_ibw": 2.97,
+    "adjbw_kg": 90.96,
+    "crcl_adjbw": 6.92,
+    "weight_used": "adj",
+    "weight_kg": 90.96,
+    "crcl": 6.92
+   }
+  },
+  {
+   "case": "Random 23",
+   "input": {
+    "sex": "f",
+    "age": 99,
+    "weight_kg": 35.8,
+    "height_cm": 170.4,
+    "scr": 4.13,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 4.13,
+    "crcl_actual": 4.2,
+    "ibw_kg": 61.8,
+    "bmi": 12.33,
+    "crcl_ibw": 7.24,
+    "weight_used": "actual",
+    "weight_kg": 35.8,
+    "crcl": 4.2
+   }
+  },
+  {
+   "case": "Random 24",
+   "input": {
+    "sex": "m",
+    "age": 76,
+    "weight_kg": 77.4,
+    "height_cm": 196.2,
+    "scr": 5.0,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 5.0,
+    "crcl_actual": 13.76,
+    "ibw_kg": 89.66,
+    "bmi": 20.11,
+    "crcl_ibw": 15.94,
+    "weight_used": "actual",
+    "weight_kg": 77.4,
+    "crcl": 13.76
+   }
+  },
+  {
+   "case": "Random 25",
+   "input": {
+    "sex": "m",
+    "age": 79,
+    "weight_kg": 160.5,
+    "height_cm": 171.1,
+    "scr": 519.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 5.871,
+    "crcl_actual": 23.16,
+    "ibw_kg": 66.93,
+    "bmi": 54.82,
+    "crcl_ibw": 9.66,
+    "adjbw_kg": 104.36,
+    "crcl_adjbw": 15.06,
+    "weight_used": "adj",
+    "weight_kg": 104.36,
+    "crcl": 15.06
+   }
+  },
+  {
+   "case": "Random 26",
+   "input": {
+    "sex": "m",
+    "age": 95,
+    "weight_kg": 35.5,
+    "height_cm": 171.8,
+    "scr": 8.87,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.87,
+    "crcl_actual": 2.5,
+    "ibw_kg": 67.57,
+    "bmi": 12.03,
+    "crcl_ibw": 4.76,
+    "weight_used": "actual",
+    "weight_kg": 35.5,
+    "crcl": 2.5
+   }
+  },
+  {
+   "case": "Random 27",
+   "input": {
+    "sex": "m",
+    "age": 45,
+    "weight_kg": 136.6,
+    "height_cm": 150.5,
+    "scr": 616.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 6.9683,
+    "crcl_actual": 25.87,
+    "ibw_kg": 48.28,
+    "bmi": 60.31,
+    "crcl_ibw": 9.14,
+    "adjbw_kg": 83.61,
+    "crcl_adjbw": 15.83,
+    "weight_used": "adj",
+    "weight_kg": 83.61,
+    "crcl": 15.83
+   }
+  },
+  {
+   "case": "Random 28",
+   "input": {
+    "sex": "f",
+    "age": 75,
+    "weight_kg": 76.5,
+    "height_cm": 181.3,
+    "scr": 3.42,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.42,
+    "crcl_actual": 17.16,
+    "ibw_kg": 71.67,
+    "bmi": 23.27,
+    "crcl_ibw": 16.08,
+    "adjbw_kg": 73.6,
+    "crcl_adjbw": 16.51,
+    "weight_used": "ibw",
+    "weight_kg": 71.67,
+    "crcl": 16.08
+   }
+  },
+  {
+   "case": "Random 29",
+   "input": {
+    "sex": "f",
+    "age": 96,
+    "weight_kg": 108.3,
+    "height_cm": 184.0,
+    "scr": 1.46,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.46,
+    "crcl_actual": 38.53,
+    "ibw_kg": 74.11,
+    "bmi": 31.99,
+    "crcl_ibw": 26.37,
+    "adjbw_kg": 87.79,
+    "crcl_adjbw": 31.23,
+    "weight_used": "adj",
+    "weight_kg": 87.79,
+    "crcl": 31.23
+   }
+  },
+  {
+   "case": "Random 30",
+   "input": {
+    "sex": "m",
+    "age": 61,
+    "weight_kg": 96.8,
+    "height_cm": 157.3,
+    "scr": 237.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.681,
+    "crcl_actual": 39.62,
+    "ibw_kg": 54.44,
+    "bmi": 39.12,
+    "crcl_ibw": 22.28,
+    "adjbw_kg": 71.38,
+    "crcl_adjbw": 29.21,
+    "weight_used": "adj",
+    "weight_kg": 71.38,
+    "crcl": 29.21
+   }
+  },
+  {
+   "case": "Random 31",
+   "input": {
+    "sex": "m",
+    "age": 93,
+    "weight_kg": 57.1,
+    "height_cm": 196.1,
+    "scr": 746.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.4389,
+    "crcl_actual": 4.42,
+    "ibw_kg": 89.57,
+    "bmi": 14.85,
+    "crcl_ibw": 6.93,
+    "weight_used": "actual",
+    "weight_kg": 57.1,
+    "crcl": 4.42
+   }
+  },
+  {
+   "case": "Random 32",
+   "input": {
+    "sex": "m",
+    "age": 83,
+    "weight_kg": 128.1,
+    "height_cm": 146.3,
+    "scr": 7.28,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.28,
+    "crcl_actual": 13.93,
+    "ibw_kg": 44.48,
+    "bmi": 59.85,
+    "crcl_ibw": 4.84,
+    "adjbw_kg": 77.93,
+    "crcl_adjbw": 8.47,
+    "weight_used": "adj",
+    "weight_kg": 77.93,
+    "crcl": 8.47
+   }
+  },
+  {
+   "case": "Random 33",
+   "input": {
+    "sex": "f",
+    "age": 20,
+    "weight_kg": 51.5,
+    "height_cm": 151.1,
+    "scr": 338.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.8235,
+    "crcl_actual": 19.08,
+    "ibw_kg": 44.32,
+    "bmi": 22.56,
+    "crcl_ibw": 16.42,
+    "adjbw_kg": 47.19,
+    "crcl_adjbw": 17.49,
+    "weight_used": "ibw",
+    "weight_kg": 44.32,
+    "crcl": 16.42
+   }
+  },
+  {
+   "case": "Random 34",
+   "input": {
+    "sex": "m",
+    "age": 58,
+    "weight_kg": 164.1,
+    "height_cm": 171.2,
+    "scr": 423.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 4.7851,
+    "crcl_actual": 39.06,
+    "ibw_kg": 67.02,
+    "bmi": 55.99,
+    "crcl_ibw": 15.95,
+    "adjbw_kg": 105.85,
+    "crcl_adjbw": 25.19,
+    "weight_used": "adj",
+    "weight_kg": 105.85,
+    "crcl": 25.19
+   }
+  },
+  {
+   "case": "Random 35",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 168.0,
+    "height_cm": 185.1,
+    "scr": 0.6,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.6,
+    "crcl_actual": 388.89,
+    "ibw_kg": 79.61,
+    "bmi": 49.03,
+    "crcl_ibw": 184.28,
+    "adjbw_kg": 114.97,
+    "crcl_adjbw": 266.13,
+    "weight_used": "adj",
+    "weight_kg": 114.97,
+    "crcl": 266.13
+   }
+  },
+  {
+   "case": "Random 36",
+   "input": {
+    "sex": "f",
+    "age": 62,
+    "weight_kg": 177.7,
+    "height_cm": 170.1,
+    "scr": 57.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.6448,
+    "crcl_actual": 253.77,
+    "ibw_kg": 61.53,
+    "bmi": 61.42,
+    "crcl_ibw": 87.87,
+    "adjbw_kg": 108.0,
+    "crcl_adjbw": 154.23,
+    "weight_used": "adj",
+    "weight_kg": 108.0,
+    "crcl": 154.23
+   }
+  },
+  {
+   "case": "Random 37",
+   "input": {
+    "sex": "m",
+    "age": 71,
+    "weight_kg": 158.6,
+    "height_cm": 152.4,
+    "scr": 803.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.0837,
+    "crcl_actual": 16.73,
+    "ibw_kg": 50.0,
+    "bmi": 68.29,
+    "crcl_ibw": 5.28,
+    "adjbw_kg": 93.44,
+    "crcl_adjbw": 9.86,
+    "weight_used": "adj",
+    "weight_kg": 93.44,
+    "crcl": 9.86
+   }
+  },
+  {
+   "case": "Random 38",
+   "input": {
+    "sex": "f",
+    "age": 68,
+    "weight_kg": 74.7,
+    "height_cm": 180.4,
+    "scr": 9.73,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.73,
+    "crcl_actual": 6.53,
+    "ibw_kg": 70.85,
+    "bmi": 22.95,
+    "crcl_ibw": 6.19,
+    "adjbw_kg": 72.39,
+    "crcl_adjbw": 6.32,
+    "weight_used": "ibw",
+    "weight_kg": 70.85,
+    "crcl": 6.19
+   }
+  },
+  {
+   "case": "Random 39",
+   "input": {
+    "sex": "m",
+    "age": 49,
+    "weight_kg": 53.0,
+    "height_cm": 191.3,
+    "scr": 306.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.4615,
+    "crcl_actual": 19.35,
+    "ibw_kg": 85.22,
+    "bmi": 14.48,
+    "crcl_ibw": 31.12,
+    "weight_used": "actual",
+    "weight_kg": 53.0,
+    "crcl": 19.35
+   }
+  },
+  {
+   "case": "Random 40",
+   "input": {
+    "sex": "f",
+    "age": 94,
+    "weight_kg": 65.3,
+    "height_cm": 170.3,
+    "scr": 244.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.7602,
+    "crcl_actual": 12.85,
+    "ibw_kg": 61.71,
+    "bmi": 22.52,
+    "crcl_ibw": 12.14,
+    "adjbw_kg": 63.15,
+    "crcl_adjbw": 12.42,
+    "weight_used": "ibw",
+    "weight_kg": 61.71,
+    "crcl": 12.14
+   }
+  },
+  {
+   "case": "Random 41",
+   "input": {
+    "sex": "f",
+    "age": 52,
+    "weight_kg": 85.5,
+    "height_cm": 161.6,
+    "scr": 157.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.776,
+    "crcl_actual": 50.01,
+    "ibw_kg": 53.83,
+    "bmi": 32.74,
+    "crcl_ibw": 31.49,
+    "adjbw_kg": 66.5,
+    "crcl_adjbw": 38.9,
+    "weight_used": "adj",
+    "weight_kg": 66.5,
+    "crcl": 38.9
+   }
+  },
+  {
+   "case": "Random 42",
+   "input": {
+    "sex": "m",
+    "age": 36,
+    "weight_kg": 142.4,
+    "height_cm": 157.9,
+    "scr": 410.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 4.638,
+    "crcl_actual": 44.35,
+    "ibw_kg": 54.98,
+    "bmi": 57.11,
+    "crcl_ibw": 17.12,
+    "adjbw_kg": 89.95,
+    "crcl_adjbw": 28.01,
+    "weight_used": "adj",
+    "weight_kg": 89.95,
+    "crcl": 28.01
+   }
+  },
+  {
+   "case": "Random 43",
+   "input": {
+    "sex": "f",
+    "age": 74,
+    "weight_kg": 165.0,
+    "height_cm": 173.4,
+    "scr": 0.43,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.43,
+    "crcl_actual": 298.98,
+    "ibw_kg": 64.52,
+    "bmi": 54.88,
+    "crcl_ibw": 116.9,
+    "adjbw_kg": 104.71,
+    "crcl_adjbw": 189.74,
+    "weight_used": "adj",
+    "weight_kg": 104.71,
+    "crcl": 189.74
+   }
+  },
+  {
+   "case": "Random 44",
+   "input": {
+    "sex": "m",
+    "age": 69,
+    "weight_kg": 122.9,
+    "height_cm": 182.7,
+    "scr": 9.72,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.72,
+    "crcl_actual": 12.47,
+    "ibw_kg": 77.44,
+    "bmi": 36.82,
+    "crcl_ibw": 7.86,
+    "adjbw_kg": 95.62,
+    "crcl_adjbw": 9.7,
+    "weight_used": "adj",
+    "weight_kg": 95.62,
+    "crcl": 9.7
+   }
+  },
+  {
+   "case": "Random 45",
+   "input": {
+    "sex": "m",
+    "age": 35,
+    "weight_kg": 175.0,
+    "height_cm": 179.2,
+    "scr": 5.15,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 5.15,
+    "crcl_actual": 49.56,
+    "ibw_kg": 74.27,
+    "bmi": 54.5,
+    "crcl_ibw": 21.03,
+    "adjbw_kg": 114.56,
+    "crcl_adjbw": 32.44,
+    "weight_used": "adj",
+    "weight_kg": 114.56,
+    "crcl": 32.44
+   }
+  },
+  {
+   "case": "Random 46",
+   "input": {
+    "sex": "f",
+    "age": 86,
+    "weight_kg": 157.3,
+    "height_cm": 167.8,
+    "scr": 8.93,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.93,
+    "crcl_actual": 11.23,
+    "ibw_kg": 59.44,
+    "bmi": 55.87,
+    "crcl_ibw": 4.24,
+    "adjbw_kg": 98.59,
+    "crcl_adjbw": 7.04,
+    "weight_used": "adj",
+    "weight_kg": 98.59,
+    "crcl": 7.04
+   }
+  },
+  {
+   "case": "Random 47",
+   "input": {
+    "sex": "m",
+    "age": 90,
+    "weight_kg": 99.2,
+    "height_cm": 154.7,
+    "scr": 682.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.7149,
+    "crcl_actual": 8.93,
+    "ibw_kg": 52.08,
+    "bmi": 41.45,
+    "crcl_ibw": 4.69,
+    "adjbw_kg": 70.93,
+    "crcl_adjbw": 6.38,
+    "weight_used": "adj",
+    "weight_kg": 70.93,
+    "crcl": 6.38
+   }
+  },
+  {
+   "case": "Random 48",
+   "input": {
+    "sex": "f",
+    "age": 38,
+    "weight_kg": 172.2,
+    "height_cm": 156.0,
+    "scr": 337.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.8122,
+    "crcl_actual": 54.39,
+    "ibw_kg": 48.76,
+    "bmi": 70.76,
+    "crcl_ibw": 15.4,
+    "adjbw_kg": 98.14,
+    "crcl_adjbw": 31.0,
+    "weight_used": "adj",
+    "weight_kg": 98.14,
+    "crcl": 31.0
+   }
+  },
+  {
+   "case": "Random 49",
+   "input": {
+    "sex": "f",
+    "age": 64,
+    "weight_kg": 44.1,
+    "height_cm": 161.9,
+    "scr": 9.29,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.29,
+    "crcl_actual": 4.26,
+    "ibw_kg": 54.1,
+    "bmi": 16.82,
+    "crcl_ibw": 5.23,
+    "weight_used": "actual",
+    "weight_kg": 44.1,
+    "crcl": 4.26
+   }
+  },
+  {
+   "case": "Random 50",
+   "input": {
+    "sex": "f",
+    "age": 50,
+    "weight_kg": 114.3,
+    "height_cm": 150.2,
+    "scr": 814.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 9.2081,
+    "crcl_actual": 13.19,
+    "ibw_kg": 43.51,
+    "bmi": 50.66,
+    "crcl_ibw": 5.02,
+    "adjbw_kg": 71.82,
+    "crcl_adjbw": 8.29,
+    "weight_used": "adj",
+    "weight_kg": 71.82,
+    "crcl": 8.29
+   }
+  },
+  {
+   "case": "Random 51",
+   "input": {
+    "sex": "m",
+    "age": 91,
+    "weight_kg": 38.8,
+    "height_cm": 171.6,
+    "scr": 7.89,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.89,
+    "crcl_actual": 3.35,
+    "ibw_kg": 67.39,
+    "bmi": 13.18,
+    "crcl_ibw": 5.81,
+    "weight_used": "actual",
+    "weight_kg": 38.8,
+    "crcl": 3.35
+   }
+  },
+  {
+   "case": "Random 52",
+   "input": {
+    "sex": "m",
+    "age": 77,
+    "weight_kg": 166.8,
+    "height_cm": 191.5,
+    "scr": 327.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 3.6991,
+    "crcl_actual": 39.46,
+    "ibw_kg": 85.41,
+    "bmi": 45.48,
+    "crcl_ibw": 20.2,
+    "adjbw_kg": 117.96,
+    "crcl_adjbw": 27.9,
+    "weight_used": "adj",
+    "weight_kg": 117.96,
+    "crcl": 27.9
+   }
+  },
+  {
+   "case": "Random 53",
+   "input": {
+    "sex": "m",
+    "age": 80,
+    "weight_kg": 39.0,
+    "height_cm": 193.7,
+    "scr": 7.63,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.63,
+    "crcl_actual": 4.26,
+    "ibw_kg": 87.4,
+    "bmi": 10.39,
+    "crcl_ibw": 9.55,
+    "weight_used": "actual",
+    "weight_kg": 39.0,
+    "crcl": 4.26
+   }
+  },
+  {
+   "case": "Random 54",
+   "input": {
+    "sex": "f",
+    "age": 74,
+    "weight_kg": 51.3,
+    "height_cm": 195.3,
+    "scr": 442.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 5.0,
+    "crcl_actual": 7.99,
+    "ibw_kg": 84.35,
+    "bmi": 13.45,
+    "crcl_ibw": 13.14,
+    "weight_used": "actual",
+    "weight_kg": 51.3,
+    "crcl": 7.99
+   }
+  },
+  {
+   "case": "Random 55",
+   "input": {
+    "sex": "f",
+    "age": 87,
+    "weight_kg": 132.3,
+    "height_cm": 161.6,
+    "scr": 38.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 0.4299,
+    "crcl_actual": 192.57,
+    "ibw_kg": 53.83,
+    "bmi": 50.66,
+    "crcl_ibw": 78.35,
+    "adjbw_kg": 85.22,
+    "crcl_adjbw": 124.04,
+    "weight_used": "adj",
+    "weight_kg": 85.22,
+    "crcl": 124.04
+   }
+  },
+  {
+   "case": "Random 56",
+   "input": {
+    "sex": "f",
+    "age": 43,
+    "weight_kg": 173.5,
+    "height_cm": 186.8,
+    "scr": 6.29,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 6.29,
+    "crcl_actual": 31.59,
+    "ibw_kg": 76.65,
+    "bmi": 49.72,
+    "crcl_ibw": 13.95,
+    "adjbw_kg": 115.39,
+    "crcl_adjbw": 21.01,
+    "weight_used": "adj",
+    "weight_kg": 115.39,
+    "crcl": 21.01
+   }
+  },
+  {
+   "case": "Random 57",
+   "input": {
+    "sex": "m",
+    "age": 78,
+    "weight_kg": 172.5,
+    "height_cm": 155.0,
+    "scr": 109.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 1.233,
+    "crcl_actual": 120.47,
+    "ibw_kg": 52.35,
+    "bmi": 71.8,
+    "crcl_ibw": 36.56,
+    "adjbw_kg": 100.41,
+    "crcl_adjbw": 70.13,
+    "weight_used": "adj",
+    "weight_kg": 100.41,
+    "crcl": 70.13
+   }
+  },
+  {
+   "case": "Random 58",
+   "input": {
+    "sex": "f",
+    "age": 42,
+    "weight_kg": 172.0,
+    "height_cm": 147.1,
+    "scr": 7.71,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 7.71,
+    "crcl_actual": 25.81,
+    "ibw_kg": 40.7,
+    "bmi": 79.49,
+    "crcl_ibw": 6.11,
+    "adjbw_kg": 93.22,
+    "crcl_adjbw": 13.99,
+    "weight_used": "adj",
+    "weight_kg": 93.22,
+    "crcl": 13.99
+   }
+  },
+  {
+   "case": "Random 59",
+   "input": {
+    "sex": "m",
+    "age": 40,
+    "weight_kg": 123.2,
+    "height_cm": 151.1,
+    "scr": 212.0,
+    "scr_unit": "umol"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 2.3982,
+    "crcl_actual": 71.35,
+    "ibw_kg": 48.82,
+    "bmi": 53.96,
+    "crcl_ibw": 28.28,
+    "adjbw_kg": 78.57,
+    "crcl_adjbw": 45.51,
+    "weight_used": "adj",
+    "weight_kg": 78.57,
+    "crcl": 45.51
+   }
+  },
+  {
+   "case": "Random 60",
+   "input": {
+    "sex": "m",
+    "age": 41,
+    "weight_kg": 152.4,
+    "height_cm": 160.1,
+    "scr": 8.53,
+    "scr_unit": "mgdl"
+   },
+   "expected": {
+    "valid": true,
+    "scr_mg_dl": 8.53,
+    "crcl_actual": 24.57,
+    "ibw_kg": 56.97,
+    "bmi": 59.46,
+    "crcl_ibw": 9.18,
+    "adjbw_kg": 95.14,
+    "crcl_adjbw": 15.34,
+    "weight_used": "adj",
+    "weight_kg": 95.14,
+    "crcl": 15.34
+   }
+  }
+ ]
+}

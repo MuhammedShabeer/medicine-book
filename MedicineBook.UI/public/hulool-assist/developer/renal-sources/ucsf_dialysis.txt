@@ -1,0 +1,52 @@
+# Source: UCSF Health IDMP "Antimicrobial dosing — intermittent & continuous hemodialysis" https://idmp.ucsf.edu/antimicrobial-dosing-intermittent-continuous-hemodialysis (accessed 2026-11-24). CRRT assumes CVVHD, UF 2 L/h, residual GFR <10. "qPM" = once daily in the evening (after HD on dialysis days).
+acyclovir IV | HD | Non-CNS HSV: 2.5 mg/kg IV x1 now, then qPM
+acyclovir IV | CRRT | Non-CNS HSV: 5 mg/kg IV q24h
+ampicillin | HD | 2 g IV x1 now, then qPM (UTI/obstetric indications)
+ampicillin | CRRT | 2 g IV q8h (UTI/obstetric indications)
+ampicillin-sulbactam | HD | 3 g IV q12h
+ampicillin-sulbactam | CRRT | 3 g IV q6h
+amoxicillin-clavulanate | HD | 500/125 mg PO x1 now, then qPM
+amoxicillin-clavulanate | CRRT | 500/125 mg PO BID
+aztreonam | HD | 2 g IV x1 now, then qPM
+aztreonam | CRRT | 2 g IV q12h
+cefazolin | HD | 2 g IV x1 now and post-HD
+cefazolin | CRRT | 2 g IV q12h
+cefepime | HD | 2 g IV x1 now and post-HD
+cefepime | CRRT | 1 g IV q8h
+cefiderocol | HD | 750 mg IV q12h over 3 h
+cefiderocol | CRRT | Effluent <=2 L/h: 1.5 g q12h; 2.1-3 L/h: 2 g q12h; 3.1-4 L/h: 1.5 g q8h; >4 L/h: 2 g q8h (all over 3 h)
+ceftaroline | HD | 200 mg IV q12h (SSTI / low-MRSA-risk CAP)
+ceftaroline | CRRT | 400 mg IV q12h (SSTI / low-MRSA-risk CAP)
+ceftazidime | HD | 1 g IV x1 now and post-HD
+ceftazidime | CRRT | 2 g IV q12h
+ceftazidime-avibactam | HD | 0.94 g IV x1 now, then qPM, over 3 h
+ceftazidime-avibactam | CRRT | 2.5 g IV q8h over 3 h
+ceftolozane-tazobactam | HD | cUTI: 750 mg IV x1, then 150 mg IV q8h (over 3 h)
+ceftolozane-tazobactam | CRRT | No data
+ceftriaxone | HD | No dose adjustment for haemodialysis (2 g IV q24h standard)
+ciprofloxacin | HD | 400 mg IV qPM or 500 mg PO qPM
+ciprofloxacin | CRRT | 400 mg IV q8h or 500 mg PO q12h
+daptomycin | HD | 8-10 mg/kg IV x1 now and post-HD
+daptomycin | CRRT | 6-8 mg/kg IV q24h (flow >2.5 L/h may need higher dosing)
+ertapenem | HD | 500 mg IV x1 now, then qPM
+ertapenem | CRRT | 1 g IV q24h
+fluconazole | HD | Oropharyngeal: 100 mg x1 now, then post-HD
+fluconazole | CRRT | Oropharyngeal: 200 mg q24h
+ganciclovir | HD | CMV treatment: 1.25 mg/kg IV x1 now and post-HD
+ganciclovir | CRRT | CMV treatment: 2.5 mg/kg IV q12h
+imipenem-cilastatin | HD | 500 mg IV q12h
+imipenem-cilastatin | CRRT | 1000 mg IV x1, then 250 mg IV q6h
+levofloxacin | HD | 500 mg x1, then 250 mg q48h
+levofloxacin | CRRT | 750 mg x1, then 250 mg q24h
+meropenem | HD | 500 mg IV x1 now, then qPM
+meropenem | CRRT | 1 g IV q8h
+piperacillin-tazobactam | HD | 2.25 g IV q8h (short infusion)
+piperacillin-tazobactam | CRRT | 4.5 g IV over 30 min x1, then 4.5 g over 4 h q8h (UCSF); or 4.5 g IV q8h short infusion (ZSFG)
+sulfamethoxazole-trimethoprim | HD | SSTI/UTI: 1 SS tab x1 now, then qPM; systemic GNR: 2.5 mg TMP/kg x1 now and qPM
+sulfamethoxazole-trimethoprim | CRRT | SSTI/UTI: 1 DS tab q12h; systemic GNR: 10 mg TMP/kg/day divided q8-12h
+valganciclovir | HD | CMV treatment: 450 mg PO x1 now and post-HD
+valganciclovir | CRRT | CMV treatment: 450 mg PO q24h
+valacyclovir | HD | 500 mg PO qPM
+valacyclovir | CRRT | Insufficient data; contact ID pharmacy
+oseltamivir | HD | Treatment: 30 mg PO x1 now, then post-HD
+oseltamivir | CRRT | Treatment: 75 mg PO BID

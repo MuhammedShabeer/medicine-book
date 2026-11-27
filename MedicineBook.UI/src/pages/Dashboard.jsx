@@ -28,7 +28,35 @@ const Dashboard = () => {
   return (
     <div className="animate-fade-in pb-8 min-h-[calc(100vh-64px)] md:min-h-screen flex flex-col">
       <h1 className="text-3xl md:text-4xl mb-2 text-slate-900 dark:text-white">Dashboard</h1>
-      <p className="text-slate-600 dark:text-slate-300 mb-8">Overview of Hulool360</p>
+      <p className="text-slate-600 dark:text-slate-300 mb-6">Overview of Hulool360</p>
+
+      {/* Hulool 360 Assist Hero Banner */}
+      <div 
+        onClick={() => navigate('/assist')}
+        className="mb-8 p-6 rounded-3xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white shadow-xl shadow-indigo-500/20 cursor-pointer hover:shadow-2xl hover:scale-[1.01] transition-all relative overflow-hidden group"
+      >
+        <div className="absolute -right-10 -bottom-10 w-48 h-48 bg-white/10 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+        <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div>
+            <div className="flex items-center gap-2 mb-2">
+              <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/20 backdrop-blur-md">
+                ✨ Unified AI · Edition 8
+              </span>
+              <span className="text-xs font-semibold text-white/80">One Question Box · 7 Clinical Engines</span>
+            </div>
+            <h2 className="text-2xl md:text-3xl font-extrabold m-0">Hulool 360° Assist</h2>
+            <p className="text-sm text-white/90 max-w-2xl mt-1.5 mb-0 leading-relaxed">
+              Ask about IV reconstitution, Spectra bug-drug coverage, cross-allergies, feeding tube administration, CrCl &amp; renal dosing, extemporaneous compounding, or HMC formulary restrictions.
+            </p>
+          </div>
+          <button 
+            type="button" 
+            className="px-5 py-2.5 rounded-2xl bg-white text-indigo-700 font-bold text-sm shadow-md hover:bg-white/95 active:scale-95 transition-all flex items-center gap-2 whitespace-nowrap self-start md:self-auto"
+          >
+            Launch Assist →
+          </button>
+        </div>
+      </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 flex-1">
         <div 

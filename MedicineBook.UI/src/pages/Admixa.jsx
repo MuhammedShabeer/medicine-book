@@ -359,6 +359,15 @@ const Admixa = () => {
 
             <span id="topActions" style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
               <Link 
+                to="/assist" 
+                className="pillbtn sm" 
+                style={{ background: 'linear-gradient(135deg, #ec4899, #8b5cf6)', color: '#fff', border: 'none', fontWeight: 600 }}
+                title="Open 7-in-1 Hulool 360° Assist"
+              >
+                <span style={{ marginRight: '4px' }}>🔮</span>
+                <span>Assist</span>
+              </Link>
+              <Link 
                 to="/admixa-ai" 
                 className="pillbtn sm" 
                 style={{ background: 'linear-gradient(135deg, #4f46e5, #7c3aed)', color: '#fff', border: 'none', fontWeight: 600 }}

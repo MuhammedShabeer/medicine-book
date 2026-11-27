@@ -1,0 +1,131 @@
+<div class="bk-app" id="nvApp">
+<aside class="bk-side" id="bkSide" aria-label="Hulool 360° Assist navigation">
+  <div class="bk-brand"><span class="bk-blob" aria-hidden="true"></span><b>Hulool 360°</b><small>Assist</small></div>
+  <button type="button" class="bk-new" id="nvNew"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>New conversation</button>
+  <nav class="bk-sec" aria-labelledby="bkRecH"><h2 class="bk-sh" id="bkRecH">Recent</h2><div class="bk-list" id="bkRecent"></div></nav>
+  <nav class="bk-sec" aria-labelledby="bkTryH"><h2 class="bk-sh" id="bkTryH">Try asking</h2><div class="bk-list" id="bkTry"></div></nav>
+  <nav class="bk-sec" aria-labelledby="bkBrH"><h2 class="bk-sh" id="bkBrH">Spectra chart</h2><div class="bk-list" id="bkBrowse">
+    <button type="button" data-tab="bug"><i style="background:var(--b-teal)"></i>Organisms</button>
+    <button type="button" data-tab="drug"><i style="background:var(--b-violet)"></i>Drugs</button>
+    <button type="button" data-tab="map"><i style="background:var(--b-amber)"></i>Coverage map</button>
+    <button type="button" data-tab="tk"><i style="background:var(--b-coral)"></i>Pharmacist toolkit</button>
+    <button type="button" data-tab="chg"><i style="background:var(--b-blue)"></i>What changed in 2026</button>
+    <button type="button" data-tab="ref"><i style="background:var(--ink3)"></i>References</button>
+  </div></nav>
+  <section class="lu-key" aria-labelledby="luKeyH"><h2 class="bk-sh" id="luKeyH">Reading Spectra verdicts</h2>
+   <p><span class="lu-ic t-first">★</span><span><b>First line</b> recommended first choice</span></p>
+   <p><span class="lu-ic t-on">✓</span><span><b>Covered</b> active against it</span></p>
+   <p><span class="lu-ic t-lim">!</span><span><b>Conditional</b> only in the stated situation</span></p>
+   <p><span class="lu-ic t-off">✕</span><span><b>Not covered</b> do not rely on it</span></p></section>
+  <div class="bk-foot"><button type="button" class="bk-thm" id="nvThm" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Theme</span></button>
+  <p id="bkFootNote">Built on Spectra's referenced chart; answers are computed from the chart by fixed rules. Check the local antibiogram; not a dosing guide.</p></div>
+</aside>
+<div class="bk-scrim" id="bkScrim" hidden></div>
+<section class="bk-main">
+  <header class="bk-mtop"><button type="button" class="bk-ic" id="bkMenu" aria-label="Open menu" aria-expanded="false" aria-controls="bkSide"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button><span class="bk-blob" aria-hidden="true"></span><b class="bk-word">Hulool 360° Assist</b><span class="bk-fill"></span><button type="button" class="bk-ic bk-new2" id="nvNew2">New</button></header>
+  <div class="bk-scroll" id="bkScroll"><div class="bk-thread">
+    <section class="bk-hello" id="nvHello" aria-labelledby="nvH">
+      <div class="as-umb" aria-hidden="true"><svg viewBox="0 0 400 236" focusable="false">
+        <defs><linearGradient id="ug1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset=".55" stop-color="#C04BD9"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+        <linearGradient id="ug2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8FF7A"/><stop offset="1" stop-color="#9BD62A"/></linearGradient>
+        <linearGradient id="ug3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B0284F"/><stop offset="1" stop-color="#5B2A86"/></linearGradient>
+        <linearGradient id="ug4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+        <linearGradient id="ug5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5AB0F5"/><stop offset="1" stop-color="#0E4C92"/></linearGradient>
+        <radialGradient id="ugl" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+        <path class="as-u1" d="M200 22 Q70 40 30 150 Q64 128 98 150 Q128 70 200 22Z" fill="url(#ug1)"/>
+        <path class="as-u2" d="M200 22 Q128 70 98 150 Q132 128 166 150 Q178 70 200 22Z" fill="url(#ug2)"/>
+        <path class="as-u3" d="M200 22 Q178 70 166 150 Q200 128 234 150 Q222 70 200 22Z" fill="url(#ug3)"/>
+        <path class="as-u4" d="M200 22 Q222 70 234 150 Q268 128 302 150 Q272 70 200 22Z" fill="url(#ug4)"/>
+        <path class="as-u5" d="M200 22 Q272 70 302 150 Q336 128 370 150 Q330 40 200 22Z" fill="url(#ug5)"/>
+        <path d="M200 22 Q70 40 30 150 Q64 128 98 150 Q132 128 166 150 Q200 128 234 150 Q268 128 302 150 Q336 128 370 150 Q330 40 200 22Z" fill="url(#ugl)"/>
+        <circle cx="200" cy="18" r="6" class="as-ukn"/>
+        <path d="M200 150 V214 Q200 230 184 230 Q170 230 170 216" class="as-uh" fill="none" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+        <p class="as-under"><span class="m-admixa"><i></i>Admixa</span><span class="m-spectra"><i></i>Spectra</span><span class="m-allergy"><i></i>Allergy Check</span><span class="m-restrictions"><i></i>HMC Restrictions</span><span class="m-enteral"><i></i>Enteral Tube</span><span class="m-calculators"><i></i>Calculators</span><span class="m-magistral"><i></i>Magistral</span></p></div>
+      <h1 id="nvH">Hulool 360° <em>Assist</em></h1>
+      <p class="as-greet" id="asGreet" aria-live="polite">How can I help you today?</p>
+      <p id="nvSub" class="lu-sub">One question box for IV admixture and chemotherapy preparation, antimicrobial coverage, anti-infective allergy, HMC restrictions, medicines via feeding tubes and extemporaneous compounding. Answers are taken from referenced Hulool monographs and charts; quick summaries and lists are compiled automatically from that text, so confirm against the full monograph before preparing or administering.</p>
+      <div class="ob" id="hxOrbit"><div class="ob-stage" id="obStage"></div><div class="bk-tiles" id="bkTiles"></div></div>
+      <div class="ask-chips" id="askChips" hidden></div>
+    </section>
+    <section class="askout bk-out" id="askOut" aria-live="polite" aria-label="Conversation" hidden></section>
+  </div></div>
+  <div class="bk-dock"><div class="bk-comp">
+    <div class="bk-slash" id="bkSlash" aria-label="Quick actions"></div>
+    <form class="ask bk-box" id="askForm" role="search" autocomplete="off">
+      <label for="askQ" class="nv-sr">Ask Hulool 360° Assist</label>
+      <div class="nx-parse" id="nxParse" hidden aria-live="polite"></div>
+      <div class="bk-row"><textarea id="askQ" rows="1" enterkeyhint="send" placeholder="Ask about a medicine, dose, preparation or restriction… e.g. “vancomycin 1.5 g q12h”" spellcheck="false"></textarea>
+      <button type="button" class="ask-go bk-send" id="bkSend" aria-label="Ask" disabled><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
+    </form>
+
+  </div></div>
+</section>
+</div>
+<div class="bk-toast" id="bkToast" role="status" aria-live="polite"></div>
+<div class="nv-xpl" id="nvXpl">
+<div class="appbar"><div class="in">
+  <button type="button" class="xp-back" id="nvBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg><span>Ask</span></button>
+  <div class="ttl"><b>Spectra</b><span>The full verified chart</span></div>
+  <div class="gsw" role="search">
+    <label for="gs" class="grplab">Search organisms and drugs</label>
+    <input id="gs" class="gs" type="search" placeholder="Search organism or drug…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="gres" aria-autocomplete="list">
+    <span class="kbd" aria-hidden="true">/</span>
+    <div id="gres" class="gres" role="listbox" hidden></div>
+  </div>
+  <button type="button" class="thm" id="thm" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+</div></div>
+<div class="wrap">
+<header class="top">
+  <h1 class="xp-h">Explore the chart <small>Every organism, drug, condition and reference behind the answers</small></h1>
+  <div class="grplab" id="grpLabel">Drug group</div>
+  <div class="grp" id="grpRow" role="group" aria-labelledby="grpLabel"></div>
+  <p id="intro"></p>
+  <div class="legend" id="legend"></div>
+</header>
+
+<div class="ctrl">
+<div class="ver" id="verRow" role="group" aria-label="Chart version"><span style="font-size:14px;font-weight:700;color:var(--muted)">Version</span><button data-ver="2026" aria-pressed="true">2026 update</button><button data-ver="2019" aria-pressed="false">Original 2019</button></div>
+<div class="tabs" role="tablist" aria-label="View">
+  <button role="tab" aria-selected="true" data-v="bug" id="tab-bug" data-short="Organism">Pick a bacterium</button>
+  <button role="tab" aria-selected="false" data-v="drug" id="tab-drug" data-short="Drug">Pick an antibiotic</button>
+  <button role="tab" aria-selected="false" data-v="map" data-short="Map">Full coverage map</button>
+  <button role="tab" aria-selected="false" data-v="tk" data-short="Toolkit">Pharmacist toolkit</button>
+  <button role="tab" aria-selected="false" data-v="chg" data-short="Changes">What changed</button>
+  <button role="tab" aria-selected="false" data-v="ref" data-short="Refs">References</button>
+</div>
+</div>
+
+<section id="v-bug" class="grid2">
+  <div class="panel" id="orgPanel"></div>
+  <div id="orgDetail"></div>
+</section>
+
+<section id="v-drug" class="grid2 hide">
+  <div class="panel">
+    <label for="q" id="lblq" style="font-size:14px;font-weight:700;display:block;margin-bottom:6px">Find an antibiotic</label>
+    <input id="q" class="search" type="search" placeholder="Meropenem" autocomplete="off">
+    <div class="dlist" id="drugList"></div>
+  </div>
+  <div id="drugDetail"></div>
+</section>
+
+<section id="v-map" class="hide">
+  <p id="mapnote" style="margin:0 0 10px;color:var(--muted)">Filled dot = active. Ring = active with a limitation. × = removed in the 2026 update. A small orange corner marks every updated cell; hover to read the change and its source.</p>
+  <div class="mx"><table id="matrix"></table></div>
+</section>
+
+<section id="v-tk" class="hide"><div id="toolkit"></div></section>
+<section id="v-ref" class="hide panel"><h2 style="margin-top:0">References</h2><div id="refs"></div></section>
+<section id="v-chg" class="hide">
+  <p style="margin:0 0 10px;color:var(--muted);max-width:80ch">Every change made to the November 2019 antibacterial chart (checked 26 September 2026), and the antifungal, antiviral, TB and antiparasitic sections added on 4 October 2026.</p>
+  <div class="mx" id="changeList"></div>
+</section>
+
+<footer>
+  Antibacterial section updated in September 2026 and re-checked in October 2026 against IDSA AMR Guidance (2026), IDSA/SHEA C. difficile (2021), CDC STI (2021), the IDSA/SIS intra-abdominal guideline (2010), FDA labels and AHFS monographs. IDSA AMR guidance is written for US practice. It shows general activity only: always check the local HMC antibiogram, culture results and antimicrobial stewardship or ID guidance before choosing therapy.<br><br>Antifungal, antiviral, TB/mycobacterial and antiparasitic sections added October 2026 from ECMM/ISHAM/ASM, IDSA, CDC, WHO, AASLD-IDSA, DHHS, ATS/ERS/ESCMID/IDSA and product labelling (see References). They are a quick reference, not a dosing guide: confirm regimens with ID, the HIV/TB/transplant teams and the current product information.<br><br>Original antibacterial chart: "The 'Best' Antibiotic Sensitivity Chart Ever", James McCormack, PharmD and Fawziah Lalji, PharmD, with Tim Lau, Faculty of Pharmaceutical Sciences, University of British Columbia (November 2019).
+</footer>
+<div class="brandfoot"><b>ANTI-INFECTIVE SPECTRUM COMPENDIUM · HULOOL 360° QUICK REFERENCE</b><span>HGH Pharmacy · For healthcare professional use · Check the local antibiogram and stewardship guidance</span></div>
+</div>
+<button type="button" class="toTop" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12z"/></svg></button>
+</div>

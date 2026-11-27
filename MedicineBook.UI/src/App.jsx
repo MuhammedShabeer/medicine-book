@@ -22,6 +22,7 @@ import BugDrugNavigator from './pages/BugDrugNavigator';
 import Admixa from './pages/Admixa';
 import AdmixaAI from './pages/AdmixaAI';
 import Restrictions from './pages/Restrictions';
+import HuloolAssist from './pages/HuloolAssist';
 
 function App() {
   return (
@@ -36,6 +37,9 @@ function App() {
               <Route path="/" element={<Layout />}>
                 <Route index element={<Navigate to="/dashboard" replace />} />
                 <Route path="dashboard" element={<Dashboard />} />
+                <Route path="assist" element={<HuloolAssist />} />
+                <Route path="hulool-assist" element={<HuloolAssist />} />
+                <Route path="ai-assist" element={<HuloolAssist />} />
                 <Route path="medicines" element={<MedicinesList />} />
                 <Route path="restrictions" element={<Restrictions />} />
                 <Route path="formulary-restrictions" element={<Restrictions />} />

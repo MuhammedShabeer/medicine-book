@@ -1,0 +1,66 @@
+# FDA = US prescribing information (via drugs.com/pro, revision date as stated). AHFS = AHFS Drug Information monograph (ASHP), via drugs.com/monograph. Accessed 2026-11-24.
+cefepime | FDA (Rev 3/2025) | usual 2 g q8h -> >60: 2 g q8h; 30-60: 2 g q12h; 11-29: 2 g q24h; <11: 1 g q24h; CAPD: 2 g q48h; HD: 1 g q24h (after HD on HD days)
+cefepime | FDA (Rev 3/2025) | usual 2 g q12h -> >60: 2 g q12h; 30-60: 2 g q24h; 11-29: 1 g q24h; <11: 500 mg q24h; CAPD: 2 g q48h; HD: 1 g day 1 then 500 mg q24h
+cefepime | FDA (Rev 3/2025) | usual 1 g q12h -> 30-60: 1 g q24h; 11-29: 500 mg q24h; <11: 250 mg q24h; CAPD: 1 g q48h; HD: 1 g day 1 then 500 mg q24h
+meropenem | AHFS (Rev 10 Apr 2026) | >50: usual dose q8h; 26-50: usual dose q12h; 10-25: 50% usual dose q12h; <10: 50% usual dose q24h; HD/PD: manufacturer data insufficient
+piperacillin-tazobactam | FDA (Rev 11/2025) | >40: 3.375 g q6h (HAP 4.5 g q6h); 20-40: 2.25 g q6h (HAP 3.375 g q6h); <20: 2.25 g q8h (HAP 2.25 g q6h); HD: 2.25 g q12h (HAP 2.25 g q8h) + 0.75 g after each HD; CAPD: 2.25 g q12h (HAP 2.25 g q8h)
+piperacillin-tazobactam | AHFS | 20-40: 2.25 g q6h (HAP 3.375 g q6h); <20: 2.25 g q8h (HAP 2.25 g q6h); HD: 2.25 g q12h (HAP q8h) + 0.75 g after each session; CAPD: 2.25 g q12h (HAP q8h)
+cefazolin | FDA (Rev 6/2020) | after loading dose: >=55: full dose; 35-54: full dose at intervals >=8h; 11-34: 50% usual dose q12h; <=10: 50% usual dose q18-24h
+cefazolin | AHFS (Sel. Rev 3 Mar 2015) | after loading dose: 35-54: full dose q>=8h; 11-34: 50% q12h; <=10: 50% q18-24h
+meropenem | FDA Merrem (Rev 12/2024) | >50: recommended dose q8h; 26-50: recommended dose q12h; 10-25: one-half dose q12h; <10: one-half dose q24h; HD/PD: inadequate information
+ampicillin | AHFS (Sel. Rev 2 Feb 2022) | suggestions only (two schemes differ): GFR 10-50 usual dose q6-12h, <10 q12-16h; OR no adjustment CrCl>=30, <=10 usual dose q8h; HD: supplemental dose after each session
+ampicillin-sulbactam | AHFS (Sel. Rev 2 Feb 2022; manufacturer) | >=30: 1.5-3 g q6-8h; 15-29: 1.5-3 g q12h; 5-14: 1.5-3 g q24h; HD (clinicians): 1.5-3 g q24h after HD
+aztreonam | AHFS (Sel. Rev 25 Jul 2023) | 10-30: 1-2 g load then 50% usual dose at usual interval; <10: usual dose load then 25% usual dose at usual interval; HD: usual dose load, 25% maintenance, + 12.5% of initial dose after each HD for serious infections; CAPD: as <10
+levofloxacin | AHFS | usual 750 mg: 20-49: 750 mg q48h; 10-19: 750 mg then 500 mg q48h; HD/CAPD: 750 mg then 500 mg q48h (no supplement). usual 500 mg: 20-49: 500 mg then 250 mg q24h; 10-19: 500 mg then 250 mg q48h; HD/CAPD: 500 mg then 250 mg q48h
+cefepime | AHFS (Sel. Rev 4 Sep 2013) | initial 2 g: 30-60: 2 g q24h; 11-29: 1 g q24h; <11: 500 mg q24h. Febrile neutropenia (2 g q8h usual): 30-60: 2 g q12h; 11-29: 2 g q24h; <11: 1 g q24h; HD: 1 g day 1 then 500 mg q24h (FN: 1 g q24h), after HD; CAPD: usual dose q48h
+ceftaroline | AHFS (Sel. Rev 4 Oct 2016) | 31-50: 400 mg q12h; 15-30: 300 mg q12h; <15 or HD: 200 mg q12h (after HD on HD days)
+imipenem-cilastatin | AHFS | susceptible: 60-<90: 400 mg q6h or 500 mg q6h; 30-<60: 300 mg q6h or 500 mg q8h; 15-<30: 200 mg q6h or 500 mg q12h. Intermediate: 60-<90: 750 mg q8h; 30-<60: 500 mg q6h; 15-<30: 500 mg q12h. <15: do not use unless HD within 48 h. HD: as 15-<30, after HD. PD: insufficient information
+ciprofloxacin | AHFS | PO: >50 no adjustment; 30-50: 250-500 mg q12h; 5-29: 250-500 mg q18h; HD/PD: 250-500 mg q24h after dialysis. IV: >30 no adjustment; 5-29: 200-400 mg q18-24h
+fluconazole | AHFS | loading 50-400 mg; >50: 100% usual dose; <=50: 50% usual dose; HD: 100% of usual dose after each dialysis; single-dose vaginal candidiasis: no adjustment
+daptomycin | AHFS (Sel. Rev 10 Nov 2025) | CrCl <30 incl. HD/CAPD: cSSSI 4 mg/kg q48h; bacteremia 6 mg/kg q48h; after HD on HD days
+ganciclovir IV | AHFS (Sel. Rev 10 Apr 2024) | induction/maintenance: 50-69: 2.5 mg/kg q12h / 2.5 mg/kg q24h; 25-49: 2.5 mg/kg q24h / 1.25 mg/kg q24h; 10-24: 1.25 mg/kg q24h / 0.625 mg/kg q24h; <10: 1.25 mg/kg 3x weekly / 0.625 mg/kg 3x weekly; HD: max 1.25 mg/kg 3x/wk induction, 0.625 mg/kg 3x/wk maintenance, shortly after HD
+valganciclovir | AHFS (Sel. Rev 12 Aug 2019) | induction/maintenance: >=60: 900 mg BID / 900 mg daily; 40-59: 450 mg BID / 450 mg daily; 25-39: 450 mg daily / 450 mg q2days; 10-24: 450 mg q2days / 450 mg twice weekly; <10 or HD: not recommended
+ceftazidime | FDA Fortaz (Rev 02/2019) | 1 g loading, then 31-50: 1 g q12h; 16-30: 1 g q24h; 6-15: 500 mg q24h; <5: 500 mg q48h; HD: 1 g loading then 1 g after each HD; PD: 1 g loading then 500 mg q24h
+ertapenem | FDA Invanz (Rev 2/2026) | >30: no adjustment; <=30 (incl. ESRD): 500 mg daily; HD: if dose given within 6 h before HD, give 150 mg after HD; >=6 h before: no supplement; PD/CRRT: no data
+acyclovir IV | FDA (Rev 6/2024) | >50: 100% q8h; >25-50: 100% q12h; >10-25: 100% q24h; <=10: 50% q24h; HD: adjust schedule so a dose is given after each dialysis; PD: no supplement
+ceftazidime-avibactam | AHFS (Sel. Rev 19 Oct 2015) | 31-50: 1.25 g q8h; 16-30: 0.94 g q12h; 6-15: 0.94 g q24h; <=5 incl. HD: 0.94 g q48h; after HD on HD days
+ceftolozane-tazobactam | FDA Zerbaxa (Rev 5/2026) | cIAI/cUTI vs HABP/VABP (q8h, over 1 h): 51-<90: 1.5 g / 3 g; 30-50: 750 mg / 1.5 g; 15-29: 375 mg / 750 mg; <15 not on HD: not established; intermittent HD: load 750 mg then 150 mg q8h / load 2.25 g then 450 mg q8h, after HD on HD days
+cefiderocol | FDA Fetroja (Rev 3/2026) | >=120: 2 g q6h; 60-119: 2 g q8h; 30-59: 1.5 g q8h; 15-29: 1 g q8h; <15 +/- HD: 0.75 g q12h (after HD); all over 3 h. CRRT effluent <=2 L/h: 1.5 g q12h; 2.1-3: 2 g q12h; 3.1-4: 1.5 g q8h; >=4.1: 2 g q8h
+cefotaxime | AHFS (Sel. Rev 30 Sep 2013, archived) | CrCl <20: 50% of usual dose at usual intervals; HD: 0.5-2 g once daily + supplemental dose after each HD
+co-trimoxazole | AHFS (Sel. Rev 4 Sep 2013) | 15-30: 50% of usual dose; <15: use not recommended
+oseltamivir | AHFS (Sel. Rev 4 Oct 2021) | treatment: >30-60: 30 mg BID; >10-30: 30 mg daily; HD: 30 mg now then 30 mg after each HD (max 5 days); CAPD: single 30 mg; ESRD no dialysis: not recommended. Prophylaxis: >30-60: 30 mg daily; >10-30: 30 mg every other day; HD: 30 mg then 30 mg after alternate HD; CAPD: 30 mg then 30 mg weekly
+colistimethate | FDA Coly-Mycin M (R04/2025), colistin base activity | >=80: 2.5-5 mg/kg/day in 2-4 doses; 50-79: 2.5-3.8 mg/kg/day in 2 doses; 30-49: 2.5 mg/kg/day once daily or in 2 doses; 10-29: 1.5 mg/kg q36h
+valacyclovir | AHFS | zoster: 30-49 1 g q12h; 10-29 1 g q24h; <10 500 mg q24h. Genital HSV initial: 30-49 1 g q12h; 10-29 1 g q24h; <10 500 mg q24h. Recurrent: 30-49 500 mg q12h; 10-29 500 mg q24h; <10 500 mg q24h. Herpes labialis: 30-49 1 g q12h x1 day; 10-29 500 mg q12h x1 day; <10 500 mg single dose. HD: give dose after HD
+nitrofurantoin | AHFS (Sel. Rev 1 Jun 2006) | contraindicated: anuria, oliguria or CrCl <60 (label wording); urine levels may be subtherapeutic CrCl <40
+clarithromycin | AHFS (Sel. Rev 10 Dec 2024) | CrCl <30: reduce dose 50% or double interval (500 mg BID usual -> 500 mg then 250 mg BID); with ritonavir: CrCl 30-60 reduce 50%, <30 reduce 75%
+teicoplanin | UK SmPC Targocid (Rev 11 Dec 2025) | no adjustment until day 4; from day 5: CrCl 30-80: half maintenance dose (usual dose q2 days or half dose daily); <30 and HD: one-third (usual dose q3 days or one-third daily); not removed by HD; adjust to trough
+colistimethate | Int. Consensus Guideline polymyxins 2019 (Pharmacotherapy 39:10-39) | loading 300 mg CBA (~9 MIU); maintenance mg CBA/day in 2 doses q12h: CrCl 0: 130; 5-<10: 145; 10-<20: 160; 20-<30: 175; 30-<40: 195; 40-<50: 220; 50-<60: 245; 60-<70: 275; 70-<80: 300; 80-<90: 340; >=90: 360. iHD: 130 mg CBA/day + 40 mg (3 h session) or 50 mg (4 h) supplement after HD. SLED: +10% daily dose per hour of SLED. CRRT: 440 mg CBA/day (220 mg q12h)
+polymyxin B | Int. Consensus Guideline polymyxins 2019 | no renal adjustment of loading or maintenance, including RRT
+vancomycin IV | AHFS (Sel. Rev 10 Dec 2025) + ASHP/IDSA/PIDS/SIDP consensus | AUC-guided (400-600 mg.h/L); loading 20-35 mg/kg (max 3 g) in critically ill; HD post-dialysis: load 25 mg/kg, maintenance 7.5 mg/kg (low-flux) or 10 mg/kg (high-flux) 3x weekly; intradialytic: load 30 (low)/35 (high) mg/kg, maintenance 7.5-10 / 10-15 mg/kg 3x weekly; CRRT: load 20-25 mg/kg, initial maintenance 7.5-10 mg/kg q12h; level-guided
+# SLED/SLED-f: UK Renal Pharmacy Group, "Principles of drug dosing during SLED and SLED-f", version 1, December 2020 (file supplied by user)
+ceftazidime | UKRPG SLED 2020 | SLED: 2 g q12h or 1 g q8h; SLED-f: 2 g q12h or 1 g q8h; non-SLED days: 500 mg-1 g q24h
+ceftriaxone | UKRPG SLED 2020 | max 2 g/24 h (all days)
+ciprofloxacin | UKRPG SLED 2020 | normal dose; no change on non-SLED days
+clarithromycin | UKRPG SLED 2020 | normal dose
+co-amoxiclav | UKRPG SLED 2020 | IV 1.2 g BD (SLED) / 1.2 g TDS (SLED-f); oral 625 mg TDS; non-SLED days IV 1.2 g BD
+colistimethate | UKRPG SLED 2020 | loading 6-10 MU (local guideline); maintenance 24 h after load: 3 MU TDS (SLED and SLED-f); non-SLED days 1.5 MU BD; give 1-2 h before SLED; TDM
+co-trimoxazole | UKRPG SLED 2020 | PCP: up to 120 mg/kg/day in 2 divided doses, after 72 h reduce to 60 mg/kg/day; non-SLED days 60 mg/kg/day in 2 doses
+daptomycin | UKRPG SLED 2020 | 6-8 mg/kg/day; non-SLED days: consider omitting (alternate-day); give after SLED
+doxycycline | UKRPG SLED 2020 | normal dose
+ertapenem | UKRPG SLED 2020 | 1 g daily or 500 mg pre + 500 mg post SLED; non-SLED days: consider omitting
+fluconazole | UKRPG SLED 2020 | 800 mg loading then 400 mg BD; non-SLED days 400 mg daily
+gentamicin | UKRPG SLED 2020 | 2-2.5 mg/kg post SLED or 6 mg/kg 1 h before SLED; redose by levels (<1 mg/L)
+levofloxacin | UKRPG SLED 2020 | 250-500 mg daily; non-SLED days 125 mg daily
+linezolid | UKRPG SLED 2020 | normal dose
+meropenem | UKRPG SLED 2020 | 1 g q8h (SLED and SLED-f); non-SLED days 1 g daily
+metronidazole | UKRPG SLED 2020 | normal dose
+moxifloxacin | UKRPG SLED 2020 | normal dose, give post SLED
+piperacillin-tazobactam | UKRPG SLED 2020 | 4.5 g TDS (SLED and SLED-f); non-SLED days 4.5 g BD
+teicoplanin | UKRPG SLED 2020 | normal loading, then from day 4 one-third dose daily or normal dose q72h; give post SLED; TDM
+vancomycin IV | UKRPG SLED 2020 | loading 20 mg/kg (15-25); pre-SLED level daily: 20-30 mg/L give 500 mg after 5 h of SLED; <20 give 1 g after 5 h; >30 withhold, recheck 3 h after SLED
+voriconazole | UKRPG SLED 2020 | normal dose; prefer oral (SBECD accumulation with IV)
+azithromycin | UKRPG SLED 2020 | normal dose (500 mg daily IV)
+caspofungin | UKRPG SLED 2020 | normal dose (70 mg load, 50 mg daily; 70 mg if >80 kg)
+anidulafungin | UKRPG SLED 2020 | normal dose (200 mg load, 100 mg daily)
+voriconazole | FDA Vfend IV (Rev 2/2026) | oral: no adjustment; IV: CrCl <50 SBECD vehicle accumulates - give oral unless benefit justifies IV, monitor SCr; HD: no adjustment
+amoxicillin-clavulanate | AHFS (Sel. Rev 2 Feb 2022) | GFR 10-30: 250 or 500 mg q12h; <10: 250 or 500 mg q24h; HD: 250 or 500 mg q24h + extra dose during and at end of HD; avoid 875 mg tablet if GFR <30; 1 g XR contraindicated CrCl <30 or HD

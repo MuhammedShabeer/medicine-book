@@ -1,0 +1,186 @@
+# Source: UCSF Health IDMP "Adult Antimicrobial Dosing, Non-dialysis" https://idmp.ucsf.edu/adult-antimicrobial-dosing-non-dialysis (accessed 2026-11-24). Transcribed via fetch; numbers as on page.
+cefazolin | Uncomplicated gram-positive infection | >30 | 1 g IV q8h
+cefazolin | Uncomplicated gram-positive infection | 10-29 | 1 g IV q12h
+cefazolin | Uncomplicated gram-positive infection | <10 | 1 g IV q24h
+cefazolin | Gram-negative or complicated gram-positive infection | >30 | 2 g IV q8h
+cefazolin | Gram-negative or complicated gram-positive infection | 10-29 | 2 g IV q12h
+cefazolin | Gram-negative or complicated gram-positive infection | <10 | 1 g IV q24h
+cefepime | Non-severe infections including cystitis | >60 | 2 g IV q12h
+cefepime | Non-severe infections including cystitis | 30-60 | 2 g IV q24h
+cefepime | Non-severe infections including cystitis | 10-29 | 1 g IV q24h
+cefepime | Non-severe infections including cystitis | <10 | 500 mg IV q24h
+cefepime | Severe infections incl. febrile neutropenia, meningitis, P. aeruginosa | >60 | 2 g IV q8h
+cefepime | Severe infections incl. febrile neutropenia, meningitis, P. aeruginosa | 30-60 | 2 g IV q12h
+cefepime | Severe infections incl. febrile neutropenia, meningitis, P. aeruginosa | 10-29 | 2 g IV q24h
+cefepime | Severe infections incl. febrile neutropenia, meningitis, P. aeruginosa | <10 | 1 g IV q24h
+meropenem | Standard dosing | >50 | 1 g IV q8h
+meropenem | Standard dosing | 26-50 | 1 g IV q12h
+meropenem | Standard dosing | 10-25 | 500 mg IV q12h
+meropenem | Standard dosing | <10 | 500 mg IV q24h
+meropenem | Meningitis, cystic fibrosis | >50 | 2 g IV q8h
+meropenem | Meningitis, cystic fibrosis | 26-50 | 2 g IV q12h
+meropenem | Meningitis, cystic fibrosis | 10-25 | 1 g IV q12h
+meropenem | Meningitis, cystic fibrosis | <10 | 1 g IV q24h
+piperacillin-tazobactam | Short infusion, non-Pseudomonas | >50 | 3.375 g IV q6h
+piperacillin-tazobactam | Short infusion, non-Pseudomonas | 10-50 | 3.375 g IV q8h
+piperacillin-tazobactam | Short infusion, non-Pseudomonas | <10 | 2.25 g IV q8h
+piperacillin-tazobactam | Short infusion, documented/suspected P. aeruginosa | >20 | 4.5 g IV q6h
+piperacillin-tazobactam | Short infusion, documented/suspected P. aeruginosa | <20 | 3.375 g IV q8h
+piperacillin-tazobactam | Extended infusion | >20 | 4.5 g IV over 30 min x1, then 4.5 g IV over 4 h q8h
+piperacillin-tazobactam | Extended infusion | <20 | Use short infusion
+ampicillin | UTI, chorioamnionitis, PPROM latency | >50 | 2 g IV q6h
+ampicillin | UTI, chorioamnionitis, PPROM latency | 30-49 | 2 g IV q8h
+ampicillin | UTI, chorioamnionitis, PPROM latency | 15-29 | 2 g IV q12h
+ampicillin | UTI, chorioamnionitis, PPROM latency | <15 | 2 g IV q24h
+ampicillin | Other infections | >50 | 2 g IV q4h
+ampicillin | Other infections | 30-49 | 2 g IV q6h
+ampicillin | Other infections | 15-29 | 2 g IV q8h
+ampicillin | Other infections | <15 | 2 g IV q12h
+acyclovir IV | Non-CNS HSV | >50 | 5 mg/kg IV q8h
+acyclovir IV | Non-CNS HSV | 25-50 | 5 mg/kg IV q12h
+acyclovir IV | Non-CNS HSV | 10-25 | 5 mg/kg IV q24h
+acyclovir IV | Non-CNS HSV | <10 | 2.5 mg/kg IV q24h
+acyclovir IV | HSV encephalitis / disseminated VZV | >50 | 10 mg/kg IV q8h
+acyclovir IV | HSV encephalitis / disseminated VZV | 25-50 | 10 mg/kg IV q12h
+acyclovir IV | HSV encephalitis / disseminated VZV | 10-25 | 10 mg/kg IV q24h
+acyclovir IV | HSV encephalitis / disseminated VZV | <10 | 5 mg/kg IV q24h
+ampicillin-sulbactam | Standard dosing | >30 | 3 g IV q6h
+ampicillin-sulbactam | Standard dosing | 15-30 | 3 g IV q12h
+ampicillin-sulbactam | Standard dosing | <15 | 3 g IV q24h
+ampicillin-sulbactam | Extended infusion, CR-A. baumannii (ID/ASP) | >60 | 9 g IV q8h over 4 h
+ampicillin-sulbactam | Extended infusion, CR-A. baumannii (ID/ASP) | 30-59 | Contact ID/ASP pharmacy
+amoxicillin-clavulanate | Most indications | >30 | 875/125 mg PO BID
+amoxicillin-clavulanate | Most indications | 10-29 | 500/125 mg PO BID
+amoxicillin-clavulanate | Most indications | <10 | 500/125 mg PO daily
+amoxicillin-clavulanate | Gram-negative bloodstream infection | >30 | 875/125 mg PO TID
+amoxicillin-clavulanate | Gram-negative bloodstream infection | 10-29 | 875/125 mg PO BID
+amoxicillin-clavulanate | Gram-negative bloodstream infection | <10 | 875/125 mg PO daily
+aztreonam | All indications | >50 | 2 g IV q8h
+aztreonam | All indications | 10-50 | 2 g IV q12h
+aztreonam | All indications | <10 | 1 g IV q12h
+cefiderocol | All indications | >120 | 2 g IV q6h over 3 h
+cefiderocol | All indications | 60-119 | 2 g IV q8h over 3 h
+cefiderocol | All indications | 30-59 | 1.5 g IV q8h over 3 h
+cefiderocol | All indications | 15-29 | 1 g IV q8h over 3 h
+cefiderocol | All indications | <15 | 750 mg IV q12h over 3 h
+ceftaroline | SSTI or CAP, low MRSA risk | >50 | 600 mg IV q12h
+ceftaroline | SSTI or CAP, low MRSA risk | 30-50 | 400 mg IV q12h
+ceftaroline | SSTI or CAP, low MRSA risk | 15-30 | 300 mg IV q12h
+ceftaroline | SSTI or CAP, low MRSA risk | <15 | 200 mg IV q12h
+ceftaroline | Severe infection, MRSA pneumonia | >50 | 600 mg IV q8h
+ceftaroline | Severe infection, MRSA pneumonia | 30-50 | 400 mg IV q8h
+ceftaroline | Severe infection, MRSA pneumonia | 15-30 | 300 mg IV q8h
+ceftaroline | Severe infection, MRSA pneumonia | <15 | 200 mg IV q8h
+ceftazidime | Short infusion, all indications | >50 | 2 g IV q8h
+ceftazidime | Short infusion, all indications | 31-50 | 2 g IV q12h
+ceftazidime | Short infusion, all indications | 15-30 | 2 g IV q24h
+ceftazidime | Short infusion, all indications | <15 | 1 g IV q24h
+ceftazidime | Extended infusion (2 g loading over 30 min) | >50 | 2 g IV q8h over 4 h
+ceftazidime | Extended infusion (2 g loading over 30 min) | 31-50 | 2 g IV q12h over 4 h
+ceftazidime | Extended infusion | <31 | Use short infusion
+ceftazidime-avibactam | All indications | >50 | 2.5 g IV q8h over 3 h
+ceftazidime-avibactam | All indications | 31-50 | 1.25 g IV q8h over 3 h
+ceftazidime-avibactam | All indications | 16-30 | 0.94 g IV q12h over 3 h
+ceftazidime-avibactam | All indications | 6-15 | 0.94 g IV q24h over 3 h
+ceftazidime-avibactam | All indications | <5 | 0.94 g IV q48h over 3 h
+ceftolozane-tazobactam | Complicated UTI | >50 | 1.5 g IV q8h over 3 h
+ceftolozane-tazobactam | Complicated UTI | 30-50 | 750 mg IV q8h over 3 h
+ceftolozane-tazobactam | Complicated UTI | 15-29 | 375 mg IV q8h over 3 h
+ceftolozane-tazobactam | Pneumonia, severe infections | >50 | 3 g IV q8h over 3 h
+ceftolozane-tazobactam | Pneumonia, severe infections | 30-50 | 1.5 g IV q8h over 3 h
+ceftolozane-tazobactam | Pneumonia, severe infections | 15-29 | 750 mg IV q8h over 3 h
+ceftriaxone | Standard / serious / meningitis | all | No renal dose adjustment (1 g q24h; 2 g q24h; 2 g q12h meningitis)
+cefuroxime PO | All indications (axetil) | >30 | 500 mg PO BID
+cefuroxime PO | All indications (axetil) | 10-29 | 250 mg PO BID
+cefuroxime PO | All indications (axetil) | <10 | 250 mg PO daily
+ciprofloxacin IV | Standard | >50 | 400 mg IV q12h
+ciprofloxacin IV | Standard | 30-50 | 400 mg IV q12h
+ciprofloxacin IV | Standard | <30 | 400 mg IV q24h
+ciprofloxacin IV | Pseudomonas, GN bloodstream infection | >50 | 400 mg IV q8h
+ciprofloxacin IV | Pseudomonas, GN bloodstream infection | 30-50 | 400 mg IV q12h
+ciprofloxacin IV | Pseudomonas, GN bloodstream infection | <30 | 400 mg IV q24h
+ciprofloxacin PO | Standard | >50 | 500 mg PO BID
+ciprofloxacin PO | Standard | 30-50 | 500 mg PO BID
+ciprofloxacin PO | Standard | <30 | 500 mg PO daily
+ciprofloxacin PO | Pseudomonas, GN bloodstream infection | >50 | 750 mg PO q12h
+ciprofloxacin PO | Pseudomonas, GN bloodstream infection | 30-50 | 500 mg PO q12h
+ciprofloxacin PO | Pseudomonas, GN bloodstream infection | <30 | 500 mg PO daily
+colistin IV | All IV indications | all | 5 mg/kg IV x1 loading, then ID pharmacy for maintenance
+sulfamethoxazole-trimethoprim | SSTI, UTI | >30 | 1 DS tab PO q12h
+sulfamethoxazole-trimethoprim | SSTI, UTI | 15-30 | 1 DS tab PO daily
+sulfamethoxazole-trimethoprim | SSTI, UTI | <15 | 1 SS tab PO daily
+sulfamethoxazole-trimethoprim | Systemic GNR, Nocardia, Stenotrophomonas | >30 | 10 mg TMP/kg/day divided q8-12h
+sulfamethoxazole-trimethoprim | Systemic GNR, Nocardia, Stenotrophomonas | 15-30 | 5 mg TMP/kg/day divided q12-24h
+sulfamethoxazole-trimethoprim | Systemic GNR, Nocardia, Stenotrophomonas | <15 | 2.5 mg TMP/kg q24h
+sulfamethoxazole-trimethoprim | PCP treatment, CNS infection | >30 | 15 mg TMP/kg/day divided q8-12h
+sulfamethoxazole-trimethoprim | PCP treatment, CNS infection | 15-30 | 7.5 mg TMP/kg/day divided q12-24h
+sulfamethoxazole-trimethoprim | PCP treatment, CNS infection | <15 | 5 mg TMP/kg q24h
+daptomycin | All indications | >30 | 8-10 mg/kg IV q24h
+daptomycin | All indications | <30 | 8-10 mg/kg IV q48h
+ertapenem | All indications | >30 | 1 g IV q24h
+ertapenem | All indications | <30 | 500 mg IV q24h
+fluconazole | All indications | >50 | full dose q24h
+fluconazole | All indications | 10-50 | 50% of target dose q24h
+fluconazole | All indications | <10 | 25% of target dose q24h
+ganciclovir | CMV treatment | >70 | 5 mg/kg IV q12h
+ganciclovir | CMV treatment | 50-69 | 2.5 mg/kg IV q12h
+ganciclovir | CMV treatment | 25-49 | 2.5 mg/kg IV q24h
+ganciclovir | CMV treatment | 10-24 | 1.25 mg/kg IV q24h
+ganciclovir | CMV prophylaxis | >70 | 5 mg/kg IV q24h
+ganciclovir | CMV prophylaxis | 50-69 | 2.5 mg/kg IV q24h
+ganciclovir | CMV prophylaxis | 25-49 | 1.25 mg/kg IV q24h
+ganciclovir | CMV prophylaxis | 10-24 | 0.625 mg/kg IV q24h
+imipenem-cilastatin | Gram-negative / Nocardia | >60 | 500 mg IV q6h
+imipenem-cilastatin | Gram-negative / Nocardia | 30-60 | 250 mg IV q6h
+imipenem-cilastatin | Gram-negative / Nocardia | 15-30 | 250 mg IV q8h
+imipenem-cilastatin | Gram-negative / Nocardia | <15 | Use alternative or consult ID pharmacy
+levofloxacin | UTI | >50 | 500 mg IV/PO q24h
+levofloxacin | UTI | 20-49 | 500 mg x1, then 250 mg q24h
+levofloxacin | UTI | <20 | 500 mg x1, then 250 mg q48h
+levofloxacin | Other incl. GN bloodstream infection | >50 | 750 mg IV/PO q24h
+levofloxacin | Other incl. GN bloodstream infection | 20-49 | 750 mg q48h
+levofloxacin | Other incl. GN bloodstream infection | <20 | 750 mg x1, then 500 mg q48h
+linezolid | All | all | No renal dose adjustment (600 mg q12h)
+metronidazole | Standard | >10 | 500 mg IV/PO q8h
+metronidazole | Standard | <10 | 500 mg IV/PO q12h
+nitrofurantoin | Cystitis treatment | >60 | 100 mg PO q12h
+nitrofurantoin | Cystitis treatment | <60 | Data limited; consider alternatives
+oseltamivir | Treatment | >60 | 75 mg PO BID
+oseltamivir | Treatment | 31-60 | 30 mg PO BID
+oseltamivir | Treatment | 10-30 | 30 mg PO daily
+oseltamivir | Prophylaxis | >60 | 75 mg PO daily
+oseltamivir | Prophylaxis | 31-60 | 30 mg PO daily
+oseltamivir | Prophylaxis | 10-30 | 30 mg PO every other day
+tigecycline | All | all | No adjustment for renal dysfunction
+valacyclovir | HSV initial episode | >=50 | 1000 mg PO q12h
+valacyclovir | HSV initial episode | 30-49 | 1000 mg PO q12h
+valacyclovir | HSV initial episode | 10-29 | 1000 mg PO q24h
+valacyclovir | HSV initial episode | <10 | 500 mg PO q24h
+valacyclovir | Herpes zoster / varicella | >=50 | 1000 mg PO q8h
+valacyclovir | Herpes zoster / varicella | 30-49 | 1000 mg PO q12h
+valacyclovir | Herpes zoster / varicella | 10-29 | 1000 mg PO q24h
+valacyclovir | Herpes zoster / varicella | <10 | 500 mg PO q24h
+valganciclovir | CMV treatment | >60 | 900 mg PO q12h
+valganciclovir | CMV treatment | 40-59 | 450 mg PO q12h
+valganciclovir | CMV treatment | 25-39 | 450 mg PO q24h
+valganciclovir | CMV treatment | 10-24 | 450 mg PO every other day
+valganciclovir | CMV prophylaxis | >60 | 900 mg PO q24h
+valganciclovir | CMV prophylaxis | 40-59 | 450 mg PO q24h
+valganciclovir | CMV prophylaxis | 25-39 | 450 mg PO q48h
+valganciclovir | CMV prophylaxis | 10-24 | 450 mg PO twice weekly
+voriconazole | All | all | No renal dose adjustment
+micafungin | All | all | Dosage adjustment not required
+amphotericin B liposomal | All | all | No adjustment for renal dysfunction; monitor SCr and electrolytes
+azithromycin | All | all | No adjustment for renal dysfunction
+doxycycline | All | all | No renal dose adjustment
+moxifloxacin | All | all | No adjustment for renal dysfunction
+vancomycin IV | All | all | Pharmacy to dose (AUC-guided); no fixed band dose
+vancomycin PO | C. difficile | all | 125 mg PO QID; no renal dose adjustment
+gentamicin | Extended-interval (excl. CF) | >=60 | 7 mg/kg IV q24h
+gentamicin | Extended-interval (excl. CF) | 40-59 | 7 mg/kg IV q36h
+gentamicin | Extended-interval (excl. CF) | 21-39 | 7 mg/kg IV q48h
+gentamicin | Extended-interval (excl. CF) | <=20 | Use conventional (level-guided) dosing
+amikacin | Extended-interval (excl. CF) | >=60 | 15 mg/kg IV q24h
+amikacin | Extended-interval (excl. CF) | 40-59 | 15 mg/kg IV q36h
+amikacin | Extended-interval (excl. CF) | 21-39 | 15 mg/kg IV q48h
+amikacin | Extended-interval (excl. CF) | <=20 | Use conventional (level-guided) dosing

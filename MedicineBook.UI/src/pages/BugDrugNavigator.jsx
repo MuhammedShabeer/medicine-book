@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useContext, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
 import { 
   ShieldAlert, 
@@ -379,6 +380,14 @@ const BugDrugNavigator = () => {
                 Standalone Spectra
               </button>
             </div>
+
+            <Link
+              to="/assist"
+              className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm flex items-center gap-1.5 text-xs font-bold hover:opacity-95 transition-all"
+              title="Open 7-in-1 Hulool 360° Assist"
+            >
+              <span>✨ Assist</span>
+            </Link>
 
             <a
               href="/spectra/index.html"
