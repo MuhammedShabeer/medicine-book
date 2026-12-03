@@ -61,19 +61,19 @@ const Layout = () => {
     { name: 'Assist', path: '/assist', icon: Bot },
     { name: 'Announcements', path: '/announcements', icon: Megaphone, hasBadge: unreadAnnouncements },
     { name: 'Medicines', path: '/medicines', icon: Pill },
-    { name: 'Restrictions', path: '/restrictions', icon: ShieldCheck },
-    { name: 'Admixa', path: '/admixa', icon: Syringe },
-    { name: 'Admixa AI', path: '/admixa-ai', icon: Sparkles },
-    { name: 'Spectra', path: '/spectra', icon: ShieldAlert },
-    { name: 'Calculator', path: '/calculator', icon: Calculator },
     ...(isAdmin ? [
+      { name: 'Restrictions', path: '/restrictions', icon: ShieldCheck },
+      { name: 'Admixa', path: '/admixa', icon: Syringe },
+      { name: 'Admixa AI', path: '/admixa-ai', icon: Sparkles },
+      { name: 'Spectra', path: '/spectra', icon: ShieldAlert },
+      { name: 'Calculator', path: '/calculator', icon: Calculator },
       { name: 'Users', path: '/users', icon: Users },
-      { name: 'Analytics', path: '/analytics', icon: Activity }
+      { name: 'Analytics', path: '/analytics', icon: Activity },
+      { name: 'Quality', path: '/operations/quality', icon: AlertTriangle },
+      { name: 'Magistral', path: '/magistral', icon: BookOpen },
+      { name: 'Stock', path: '/operations/stock', icon: PackageOpen }
     ] : []),
-    { name: 'Quality', path: '/operations/quality', icon: AlertTriangle },
-    { name: 'Magistral', path: '/magistral', icon: BookOpen },
-    { name: 'Stock', path: '/operations/stock', icon: PackageOpen },
-      { name: 'References', path: '/references', icon: Heart },
+    { name: 'References', path: '/references', icon: Heart },
     { name: 'About', path: '/acknowledgements', icon: Heart }
   ];
 
