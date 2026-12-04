@@ -49,7 +49,6 @@ const Layout = () => {
 
   const publicPaths = ['/assist', '/hulool-assist', '/ai-assist', '/spectra', '/bug-drug-navigator', '/bug-drug', '/antibiogram', '/admixa', '/admixa-ai', '/iv-ai', '/restrictions', '/formulary-restrictions', '/calculator', '/references', '/acknowledgements'];
   const isPublicRoute = publicPaths.some(p => location.pathname === p || location.pathname.startsWith(p + '/'));
-  const isFullBleed = ['/assist', '/hulool-assist', '/ai-assist'].some(p => location.pathname === p || location.pathname.startsWith(p + '/'));
 
   if (!user && !isPublicRoute) {
     return <Navigate to="/login" replace />;
@@ -168,11 +167,7 @@ const Layout = () => {
       </div>
 
       {/* Main Content Area */}
-      <div className={`w-full md:flex-1 md:max-w-[calc(100vw-16rem)] ${
-        isFullBleed
-          ? 'p-0 overflow-hidden h-[calc(100dvh-133px)] md:h-screen shrink-0'
-          : 'flex-1 p-4 md:p-8 overflow-y-auto min-h-[calc(100vh-64px)] md:min-h-screen'
-      }`}>
+      <div className="flex-1 p-4 md:p-8 overflow-y-auto w-full md:max-w-[calc(100vw-16rem)] min-h-[calc(100vh-64px)] md:min-h-screen">
         <Outlet />
       </div>
 
