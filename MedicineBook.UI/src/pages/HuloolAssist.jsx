@@ -118,7 +118,7 @@ export default function HuloolAssist() {
   const iframeSrc = `/assist/index.html?uid=${encodeURIComponent(user?.username || 'CLINICIAN')}&name=${encodeURIComponent(staffName)}&role=${roleName}&site=HGH&app=8.0.0`;
 
   return (
-    <div ref={containerRef} className="w-full h-full overflow-hidden bg-white dark:bg-slate-950">
+    <div ref={containerRef} className="w-full h-[calc(100dvh-133px)] md:h-screen overflow-hidden bg-white dark:bg-slate-950">
       <iframe
         ref={iframeRef}
         src={iframeSrc}

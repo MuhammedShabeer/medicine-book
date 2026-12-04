@@ -168,10 +168,10 @@ const Layout = () => {
       </div>
 
       {/* Main Content Area */}
-      <div className={`flex-1 w-full md:max-w-[calc(100vw-16rem)] ${
+      <div className={`w-full md:flex-1 md:max-w-[calc(100vw-16rem)] ${
         isFullBleed
-          ? 'p-0 overflow-hidden h-[calc(100dvh-133px)] md:h-screen'
-          : 'p-4 md:p-8 overflow-y-auto min-h-[calc(100vh-64px)] md:min-h-screen'
+          ? 'p-0 overflow-hidden h-[calc(100dvh-133px)] md:h-screen shrink-0'
+          : 'flex-1 p-4 md:p-8 overflow-y-auto min-h-[calc(100vh-64px)] md:min-h-screen'
       }`}>
         <Outlet />
       </div>
