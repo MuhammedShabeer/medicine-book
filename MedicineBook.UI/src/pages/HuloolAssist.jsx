@@ -263,7 +263,10 @@ export default function HuloolAssist() {
   };
 
   return (
-    <div className="hulool-assist-root w-full max-w-5xl mx-auto flex flex-col gap-4 animate-fade-in pb-8">
+    <div
+      className="hulool-assist-root w-full max-w-5xl mx-auto flex flex-col gap-4 animate-fade-in pb-8"
+      data-theme={theme === 'dark' ? 'dark' : 'light'}
+    >
       {/* Native Hulool360 Header Card */}
       <div className="glass-panel p-4 md:p-5 flex flex-wrap items-center justify-between gap-4 border border-slate-200/80 dark:border-white/10 rounded-3xl shadow-sm">
         <div className="flex items-center gap-3">

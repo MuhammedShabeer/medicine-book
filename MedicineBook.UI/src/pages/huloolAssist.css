@@ -1766,10 +1766,18 @@ table.mg-f td.q .o{display:block;font-weight:400;color:var(--ink3);font-size:10.
 .hulool-assist-root .bk-box textarea::placeholder {
   color: #64748b;
 }
+.hulool-assist-root .bk-slash {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  overflow: visible;
+  padding-bottom: 6px;
+}
 .hulool-assist-root .bk-slash button {
   background: #ffffff;
   color: #334155;
   border: 1px solid #e2e8f0;
+  white-space: nowrap;
 }
 .dark .hulool-assist-root .bk-slash button {
   background: #1e293b;
